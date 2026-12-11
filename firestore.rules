@@ -1,0 +1,28 @@
+rules_version = '2';
+// Direktorat Arsip Zona — Firestore security rules.
+// Replace ADMIN_EMAIL@example.com with your admin account (the /admin page can download this file with it filled in).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email == 'ADMIN_EMAIL@example.com';
+    }
+
+    // Archive content: anyone can read, only the admin can change it.
+    match /entries/{id}  { allow read: if true; allow write: if isAdmin(); }
+    match /photos/{id}   { allow read: if true; allow write: if isAdmin(); }
+    match /tracks/{id}   { allow read: if true; allow write: if isAdmin(); }
+    match /maptiles/{id} { allow read: if true; allow write: if isAdmin(); }
+
+    // Visit log: visitors may append one well-formed record; only the admin can read or purge.
+    match /visits/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['device','path','view','ts','kind','ref','lang','w'])
+        && request.resource.data.device is string && request.resource.data.device.size() <= 64
+        && request.resource.data.path is string && request.resource.data.path.size() <= 120
+        && request.resource.data.ts == request.time;
+      allow read, delete: if isAdmin();
+      allow update: if false;
+    }
+  }
+}

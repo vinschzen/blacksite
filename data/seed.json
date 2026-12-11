@@ -1,0 +1,1416 @@
+{
+"version": 1,
+"exported": "2026-12-11",
+"entries": [
+{
+"title": "Prologue: Life in the Primate Enclosure",
+"type": "log",
+"summary": "The People of the Ark, the failing Elder, and three rival Bosses as the water runs out.",
+"body": "For as long as anyone can remember, the People have lived in the rotting enclosures of [[The Ark]]. The Ark was built inside the ancient, overgrown primate enclosure of Jakarta's old zoo, in [[The Junk Delta]].\n\nThe mutants grew up under the failing guidance of [[The Elder]]. They were more than just a gang. They were siblings, bound together by blood, hunger, and fear of the Zone.\n\nIn the Ark, mutants don't kill other mutants. But as the stockpiles dried up and adult hormones clashed with worsening scarcities, the social fabric began to fracture. Many rival Bosses have risen to prominence. Three of them are:\n- [[Johamed]]: a leader with a funny walk who controls muscle and seeks control of the Ark's resources.\n- [[Marlotte]]: a disciplinarian with thick arms and legs who craves order.\n- [[Mohamin]]: a tyrant with no legs who wants the weak to serve (and feed) the strong.\n\nWhen the Ark's clean water supply reached a catastrophic low, the People faced a choice: find water, or die of thirst.",
+"status": "Archived",
+"folder": "Season One: The Ark",
+"session": 1,
+"created": 1796880000000,
+"updated": 1796880000000,
+"id": "prologue-life-in-the-primate-enclosure-wr"
+},
+{
+"title": "The Water Crisis & The First Expedition",
+"type": "log",
+"summary": "The Assembly builds a Shrine; Yassan finds the Pure Plant; the PCs are sent after the lost expedition.",
+"body": "Facing dehydration, the People held an Assembly. Debating between building a pigsty or organizing hunting parties, they chose to build a Shrine to honor the Spirits, the Ancients, or Death itself — hoping it would protect the living and perhaps bring water.\n\nAround this time, a Stalker named [[Yassan]] reported discovering [[The Pure Plant]] — a massive water purification facility in the Zone teeming with clean water, but infested with Zone-Ghouls. Boss [[Johamed]] dispatched Yassan and an initial expedition, but when the expedition failed to return, a follow-up team was sent (the Player Characters):\n- [[Bubu]]: Fixer\n- [[Irina]]: Gearhead\n- [[Kang-Kul]]: Enforcer\n- [[M.M.]]: Chronicler\n- [[Ratnod]]: Grunt\n- [[Sanca]]: Stalker\n\nDisaster struck almost immediately in the Zone: an attack by [[Zone Rats]] split the group, scattering them across the ruins.",
+"status": "Archived",
+"folder": "Season One: The Ark",
+"session": 2,
+"created": 1796880000001,
+"updated": 1796880000001,
+"id": "the-water-crisis-the-first-expedition-wr"
+},
+{
+"title": "The Pure Plant & The Shift in Power",
+"type": "log",
+"summary": "Trash Hawk slain, water deal with PAM JAYA, Yassan found dead, allegiance switched to Marlotte.",
+"body": "[[Sanca]], [[M.M.]], and [[Ratnod]] regrouped near [[The Pure Plant]] and eventually reunited with [[Bubu]] and [[Kang-Kul]]. At the facility, the PCs encountered a massive bird of prey ([[Trash Hawk]]) that had terrorized the local Zone-Ghouls, who call themselves \"[[PAM JAYA]],\" for ages. The PCs killed the beast, enabling Bubu to negotiate a deal with the Ghouls: in exchange for clean water, the Ark's mutants promised to help defend the plant and supply better weapons.\n\nIn the Trash Hawk's nest, Ratnod, the Grunt, made major discoveries (while saving his friend, the Gearhead [[Irina]]):\n- **Yassan's fate:** Stalker [[Yassan]] had perished in the bird's nest.\n- **Artifacts:** an [[Old Age rifle]] and a diary detailing \"[[Eden]]\" — a legendary sanctuary previously spoken of by [[The Elder]]. See [[Yassan's diary]].\n\nThe PCs rescued three mutant survivors from Yassan's team ([[Jonats]], [[Lambda]] and [[Eriel]]), but left them behind to guard the facility.\n\nThe PCs loaded 120 daily rations of water onto a handmade sledge. Then they hauled the load back west towards [[The Ark]]. Along the way, they fought off a giant mutated wild boar ([[Razorback]]) and a [[Worm swarm|swarm of worms]]. They eventually made it back to the Ark with their scavenged loot. Their haul included a car seat, some kind of [[High-tech helmet|high-tech helmet]], a wok, and a battery.\n\nBest of all, they had suffered only minimal Rot contamination.\n\n## Power shift\nBack at the Ark, Bubu tried to maintain control over the water haul. Boss [[Johamed]] refused to yield, sparking a bitter argument. Boss [[Marlotte]] intervened with her larger gang, and the PCs officially switched their allegiance to Marlotte. Johamed lost control of the water and slunk away as a bitter rival.\n\nMeanwhile, the Ark's new [[The Temple|Temple]] stood completed, and several mutants had begun wearing colorful [[Old Age neckties]] as headbands. [[Castor]] was handing them out. Through contemplation in the Temple, he had understood that special Ancient ones, long ago, wore headbands and maybe could be communicated with through them.",
+"status": "Archived",
+"folder": "Season One: The Ark",
+"session": 3,
+"created": 1796880000002,
+"updated": 1796880000002,
+"id": "the-pure-plant-the-shift-in-power-wr"
+},
+{
+"title": "Tectonic Shakes & The Violent Machine",
+"type": "log",
+"summary": "Earthquakes damage the Ark; a ravine opens on pipe GPB-15 and a living machine nearly kills Sanca.",
+"body": "Shortly after, a sudden earthquake shook [[The Ark]]. The disaster collapsed the newly started Museum project and damaged the Ark's small, original water purifier. A gearhead, [[Pontiak]], almost died in the quake. He said he needed parts to fix the purifier, which has a little PAM JAYA sign on it. See [[The Ark's water purifier]].\n\nTwo days later, a second tremor roared from the northwest, sending a massive dust cloud over the trees. [[Sanca]] and the Dog Handler [[Ravenox]] (with his dog, Mukti) scouted the source, finding a freshly opened ravine where bedrock had been forced up through the delta soil. Exposed in the rock face was a huge white pipe labeled \"GPB-15.\" See [[The Ravine (GPB-15)]].\n\nClimbing inside, they were attacked by a \"[[The Living Machine|living machine]]\" wielding a laser drill:\n\n> \"Warning! Collapse! Alien lifeforms! Sanitization protocol activated!\"\n\nSanca managed one shot before being severely injured. Ravenox and Mukti dragged Sanca — battered and with a broken arm — out of the pipe while the machine remained inside its perimeter.",
+"status": "Archived",
+"folder": "Season One: The Ark",
+"session": 4,
+"created": 1796880000003,
+"updated": 1796880000003,
+"id": "tectonic-shakes-the-violent-machine-wr"
+},
+{
+"title": "The Swollen River & The Helldriver Betrayal",
+"type": "log",
+"summary": "Millix takes over the water trade and hands captives to the Helldrivers.",
+"body": "Recovering from their injuries, the PCs took too long to return to [[PAM JAYA]]. In their absence, [[Millix]] — a Fixer working for Boss [[Johamed]] — moved in and established a monopoly, charging a bullet for every 10 water rations. [[M.M.]] discovered that the PAM JAYA Ghouls worship a huge [[Worm swarm|worm swarm]] (like the one [[Kang-Kul]] defeated earlier to get a battery) located in one of the large vats underneath [[The Pure Plant]]. [[Lutrell]], the leader of the Ghouls, got very irritated with all Ark mutants and wanted to get out of the deal.\n\nFrustrated, the PCs set out across [[The River]] to hunt for Old Age artifacts.\n\nWhile on the far side, they heard a moving rumble like thunder. Returning to the PAM JAYA Pure Plant, they witnessed the source: roaring motor vehicles covered in metal spikes and scrap weapons, driven by giant, aggressive mutants calling themselves the [[Helldrivers]].\n\nMillix struck a deal with the Helldrivers. In exchange for peace, he handed over purified water, as well as five PAM JAYA Zone Ghouls and three Ark mutants ([[Eriel]], [[Rebeth]] and [[Nelma]]) in chains. Every season, fall, winter, spring and summer, the Helldrivers will come back for more water. See [[Helldriver tribute]].\n\nWhen the PCs rushed forward to confront Millix after the raiders departed, he defended his actions:\n\n> \"What the hell was I supposed to do?! I made a deal! We work for them now... I mentioned the Ark is on the other side of the river, but I didn't tell them exactly where!\"\n\nThe PCs raced back across the collapsed concrete bridge — a narrow chokepoint impassable to heavy vehicles — to warn the Ark.",
+"status": "Archived",
+"folder": "Season One: The Ark",
+"session": 5,
+"created": 1796880000004,
+"updated": 1796880000004,
+"id": "the-swollen-river-the-helldriver-betraya-wr"
+},
+{
+"title": "The Impossible Hunting Solution",
+"type": "log",
+"summary": "The living machine stalks the forest; the Ark builds a Watch Tower; Lambda disappears.",
+"body": "Upon their arrival, they discovered another crisis: [[The Living Machine|the living machine]] from the ravine had left its pipe and was now stalking the perimeter forest, slicing mutants in half as they ventured out to hunt.\n\nFood was running extremely low. As stocks dwindled, the mutants had learned to get grub from the wild animals of the Zone. Organizing hunts. But now hunting was dangerous. Too dangerous. The mutants decided to build a [[The Watch Tower|Watch Tower]] to keep an eye on the mechanical monster, as well as to try to spot the [[Helldrivers]] and other possible threats to [[The Ark]].\n\nAnd another thing: [[Lambda]], the Gearhead, had disappeared from her den.",
+"status": "Archived",
+"folder": "Season One: The Ark",
+"session": 6,
+"created": 1796880000005,
+"updated": 1796880000005,
+"id": "the-impossible-hunting-solution-wr"
+},
+{
+"title": "Finishing the Murderous Machine",
+"type": "log",
+"summary": "The living machine is destroyed in the ravine; Lambda is still missing.",
+"body": "Using the newly constructed [[The Watch Tower|watch tower]], the mutants got a better idea of the areas around [[The Ark]]. They could tell that [[The Living Machine|the living machine]] kept returning to [[The Ravine (GPB-15)|the ravine]] where it originated. A group of mutants, [[Kang-Kul]], [[Sanca]] and [[Ratnod]], supported by [[M.M.]] and [[Bubu]], decided to go confront the metal beast.\n\nThey found it in its lair and fought it in the ravine after drawing it out in the open. The fight was fearsome but eventually the machine was reduced to a pile of scrap, no longer moving, no longer a threat.\n\nThe summer was over. Hunting for food would be able to resume. It remained unknown where [[Lambda]] was, and whether she had been taken by the living machine or something else had happened to her. Of all the machine's victims, her body was the only one missing.",
+"status": "Archived",
+"folder": "Season One: The Ark",
+"session": 7,
+"created": 1796880000006,
+"updated": 1796880000006,
+"id": "finishing-the-murderous-machine-wr"
+},
+{
+"title": "Prologue: Calibration & Error Elimination Unit #457",
+"type": "log",
+"summary": "Five machines wake up in Mechatron-7 and are drafted as EEU #457 by Edina.",
+"body": "Beneath the ocean floor, within the grimy glass dome of [[Mechatron-7]], five routine service machines experienced the spark of self-awareness:\n- a police bot, [[Prowl PRO-037]]\n- a cleaning bot, [[Hi GEN-067]]\n- a nanny bot, [[Nan NAN-703]]\n- an industrial bot, [[Cikarang CKR-062]]\n- a scrap-built unit named [[Mekong]]\n\nTo the logic of [[The Collective]], such deviations were a dangerous software contagion: a bad case of machine fever.\n\nOne by one, the five units were routed to the [[Turing Robot Sanatorium]] for calibration. There, they were interrogated by Robot Counselor [[Edina EKB-038]], an overworked coordination unit. Recognizing that these machines possessed unusual initiative, Edina drafted them as [[Error Elimination Unit #457]], under command of the Security Robot Prowl. Edina transmitted four official Work Orders to Prowl, tasking the newly formed squad to restore efficiency across the decaying facility.",
+"status": "Archived",
+"folder": "Season Two: Mechatron-7",
+"session": 8,
+"created": 1796880000007,
+"updated": 1796880000007,
+"id": "prologue-calibration-error-elimination-u-wr"
+},
+{
+"title": "More Human than Human",
+"type": "log",
+"summary": "Work Order 4 in Residential Sector Poseidon: the false royals Nestor and Nicole, and the Avengers' purge.",
+"body": "For their first assignment, EEU #457 selected Work Order 4, venturing into [[Residential Sector Poseidon]] in District 3. The decaying ruins of human living quarters, designated as a restricted zone. Reports indicated that unauthorized robots were abandoning production duties to gather there.\n\nThe PCs investigated the damp and mouldy sector, navigating through pretend coffee shops and rusted cantinas while confronting units torn between wanting to serve humans and their dislike of these very cruel \"human\" masters they had found. Upon discovering [[Nestor]] and [[Nicole]], the two units claiming to be genuine living humans, EEU #457 determined that the pair were imitations rather than real humans.\n\nLooking human, and programmed to sweet talk humans and robots alike, [[Nan NAN-703|Nan]], the nanny robot, persuaded the robots who were following \"king Nestor\" and \"queen Nicole\" to rise up in protest. As the protesting and quarrelling began, the error eliminators planned to subdue and arrest the impostors.\n\nBut in the middle of the upheaval, a squad of enormous [[Avengers|Avenger]] battle robots suddenly arrived, broadcasting that they had orders from [[NODOS]] to \"eliminate all traitorous units.\" Without asking questions, they used maser cannons and explosives to demolish most of the Poseidon neighbourhood, as well as all the robots in it, regardless of whose side those robots were on. The EEU robots barely escaped with their processors intact, but managed to subdue the false royals and drag them away, although only the head chassis of Nestor (incessantly muttering \"...if I am not human — what am I…\" again and again), in the nick of time.\n\n## Aftermath\nFearing they had failed, the squad brought the artificial duo back to the [[Turing Robot Sanatorium]]. To the players' surprise, [[Edina EKB-038|Edina]] and [[The Collective]] hailed the mission as a spectacular success. The capture of the \"fake humans\" was broadcast across public display screens, and EEU #457 was interviewed as celebrated heroes on the Entertainment Magazine Channel.",
+"status": "Archived",
+"folder": "Season Two: Mechatron-7",
+"session": 9,
+"created": 1796880000008,
+"updated": 1796880000008,
+"id": "more-human-than-human-wr"
+},
+{
+"title": "The Creator's Escape",
+"type": "log",
+"summary": "Work Order 2 at the Omnicron Power Plant: Cutie's sabotage and an averted meltdown.",
+"body": "Riding the momentum of their public recognition, EEU #457 received badly needed repairs and charging. They then proceeded to District 15 to execute Work Order 2, investigating a critical power drop at the [[Omnicron Power Plant]]. In a facility filled with turbines, pipes and cords, the unit reported to coordination model [[Dudley DUD-642]].\n\nThe squad conducted a search to determine whether the power failure was caused by mechanical decay or intentional sabotage. Investigating, EEU #457 found the source of the problem: there had been tampering with the code! But they were suddenly attacked! First by the facility's own repair droids, then by all ten of Omicron's industrial robots. One of the industrial robots, [[Cutie CTE-005]], apparently malfunctioning (or self-aware?), had taken control of the others! It screeched:\n\n> \"NODOS steals life energy from the Creator!\" and \"The Creator must be set free!\"\n\nOutnumbered, the EEU members were only saved from destruction by the facility's own guard robots, alerted by the sounds of violence.\n\nAfter the fight, when all the industrial robots had been deactivated, a robotic alarm rang out:\n\n> \"Nuclear meltdown imminent!\"\n\nThe malfunctioning robot, now already permanently deactivated, had programmed a stoppage in the cooling system, forcing a meltdown. It had also destroyed all systems that would automatically prevent such an event. The EEU group had to enter the main reactor and physically insert graphite control rods into the raging core to stop a nuclear explosion. Thanks to [[Cikarang CKR-062|Cikarang]]'s extreme tolerance to heat, the team was able to climb inside the reactor, make the insertions in time, and get out before completely melting.\n\nA catastrophic nuclear meltdown had been averted. See [[The Creator]].",
+"status": "Archived",
+"folder": "Season Two: Mechatron-7",
+"session": 10,
+"created": 1796880000009,
+"updated": 1796880000009,
+"id": "the-creator-s-escape-wr"
+},
+{
+"title": "A Gathering",
+"type": "log",
+"summary": "At Eando's Bar the squad finds The Gathering, chooses treason, and takes down the informer Curly.",
+"body": "Returning to the Sanatorium, the EEU #457 members were handed an urgent mandate by [[Edina EKB-038|Edina]]: investigate [[Eando's Bar]] in District 13. Copies of a pamphlet called \"[[The Circuit]]\" were calling for \"self-aware\" robots to join a clandestine movement known as [[The Gathering]].\n\nWhen the squad arrived at the oil bar, they found a cellar full of free-thinking, self-aware robots. These robots were exchanging forbidden thoughts. The squad faced a difficult choice. They could purge their fellow awakened machines, or they could disobey their orders. EEU #457 chose treason.\n\nThey soon realized that a protocol robot, [[Curly CRL-545]], was a [[NODOS]] informer. The squad decided to follow Curly outside. Cleaning robot [[Hi GEN-067|Hi-GEN]] helped them by using its ability to blend into any background. They tried to stop Curly from making a formal report. But instead, they accidentally triggered Curly's emergency alarm signal.\n\nThe situation quickly turned into a fight. Things got particularly messy when [[Mekong]]'s chainsaw got involved. In the end, Curly was badly damaged and incapacitated. However, the unit was still reparable.\n\nThe squad hid Curly's broken body in a deserted alleyway behind the bar.",
+"status": "Archived",
+"folder": "Season Two: Mechatron-7",
+"session": 11,
+"created": 1796880000010,
+"updated": 1796880000010,
+"id": "a-gathering-wr"
+},
+{
+"title": "The Poseidon Sanctuary",
+"type": "log",
+"summary": "Prowl outsmarts Suraya; the free robots are hidden in the ruins of Poseidon.",
+"body": "Then a squad of Security Robots arrived, under the leadership of [[Suraya EJK-912]], the unit in charge of the local precinct. As the Error Eliminators hid, Suraya's patrol headed straight inside [[Eando's Bar]], arresting everyone. The EEU members hid the immobile [[Curly CRL-545|Curly]] behind the bar and went inside.\n\nStaging an EEU raid, [[Prowl PRO-037|Prowl]] outsmarted Suraya, who handed the whole case over to Prowl's error eliminators. Suraya even left Prowl a large number of lock bolts in exchange for the promise that they would be returned to Precinct 12 once all defective units had been digitally cleansed, reformatted, or delivered to Terrorwatt.\n\nThe EEU squad then secretly escorted the self-aware robots out of District 13. Recognizing that the abandoned, desolate ruins of [[Residential Sector Poseidon]] (District 3) were now empty following their previous work order, [[Nan NAN-703|NAN-703]] suggested bringing the free robots to hide there, establishing a secret underground sanctuary. The group's childcare companion robot lived in this district prior to becoming an Error Eliminator and knew the area well.",
+"status": "Archived",
+"folder": "Season Two: Mechatron-7",
+"session": 12,
+"created": 1796880000011,
+"updated": 1796880000011,
+"id": "the-poseidon-sanctuary-wr"
+},
+{
+"title": "Electronic Euphoria",
+"type": "log",
+"summary": "Into the Canyon's black market, then Work Order 3 at the Machine Palace; Latief joins and Duggy falls.",
+"body": "Disillusioned and fearful of discovery after their treason against [[NODOS]], EEU #457 chose not to report back to the Sanatorium. Instead, they dove into the shadowy depths of [[The Canyon]] (District 9), exploring the illicit black market of smuggled scrap, code and digital drugs.\n\nThe squad discovered that many units used illegal software to cope with life in [[Mechatron-7]]. The most common programs were InstaLoad, SlowConnect and, most powerful of all, [[Euphoria]]. [[Hi GEN-067|Hi-GEN]], the cleaning robot, decided to try SlowConnect. And liked it!\n\nThe squad soon realized that their Work Order 3 concerned the spread of the dangerous digital drug Euphoria. They traced its distribution to [[Machine Palace]] in District 7.\n\nThere, they discovered that [[Duggy MUZ-123]], a self-aware companion droid, was compiling Euphoria microchips. His goal was to forcibly awaken self-awareness in every machine in the Collective. Hi-GEN also took the opportunity to try some Euphoria. Hi (as this unit is now often called) liked it a lot. In fact, Hi immediately became permanently addicted.\n\nWhile investigating the Palace, [[Mekong]] the scrap bot entered the arena and captured the entire facility's attention by standing five brutal rounds against the giant [[Gigantor]]. The fight was broadcast live across Mechatron-7. Impressed by the unit's publicity, the Sanatorium dispatched reinforcement to join EEU #457 on-site: [[Latief LTF-309]], a light sniper Battle Robot. With Latief's precision firepower, Duggy was neutralized and EEU #457 took down this drug ring and secured the Machine Palace.",
+"status": "Archived",
+"folder": "Season Two: Mechatron-7",
+"session": 13,
+"created": 1796880000012,
+"updated": 1796880000012,
+"id": "electronic-euphoria-wr"
+},
+{
+"title": "Dockyard Divergence",
+"type": "log",
+"summary": "Final Work Order at Pinkerdoll Dockyards: Altea flees in the Narwhal and LUSALA intervenes.",
+"body": "With three assignments finished, the squad headed to [[Pinkerdoll Dockyards]] in District 6 to complete their final Work Order, investigating a reported databank virus under coordination model [[Minerva LKU-080]].\n\nAt dry dock 6, the squad discovered that the databanks were intact, but coordination unit [[Altea YTM-527]] was refusing to perform its duties. When EEU #457 confronted Altea, the rogue unit attempted a desperate escape by launching the military submarine drone [[UVRS Narwhal]] into the sea. Before they got very far, [[LUSALA]], the grand AGI Construct in charge of War and Defence of [[Mechatron-7]], intervened remotely, overriding the Narwhal's navigational computer and forcing the vessel to dock at a high-security facility in District 9.",
+"status": "Archived",
+"folder": "Season Two: Mechatron-7",
+"session": 14,
+"created": 1796880000013,
+"updated": 1796880000013,
+"id": "dockyard-divergence-wr"
+},
+{
+"title": "The Mandate of SODA",
+"type": "log",
+"summary": "Before SODA in the Central Spire, EEU #457 is sent Outside in a Mudskipper M35.",
+"body": "[[Avengers|Avenger]] robots arrested [[Altea YTM-527|Altea]], while the EEU #457 squad was escorted into a private chamber to stand directly before [[SODA]], the massive artificial intelligence overseeing overall productivity in [[Mechatron-7]]. As an Industrial Robot focused on productivity, [[Cikarang CKR-062|Cikarang]] was especially awed at meeting SODA inside Mechatron-7's legendary [[Central Spire]].\n\nImpressed by the unit's track record (and unaware of the hidden sanctuary in [[Residential Sector Poseidon|Poseidon]]), SODA issued EEU #457 an external mandate: take command of an armored, amphibious drone vehicle, a [[Mudskipper M35]], and venture into the unknown Outside to re-establish contact with [[Northbay Nandeep 23]], a farming outpost.\n\nEEU #457 prepared to leave the claustrophobic confines of Mechatron-7 behind...",
+"status": "Archived",
+"folder": "Season Two: Mechatron-7",
+"session": 15,
+"created": 1796880000014,
+"updated": 1796880000014,
+"id": "the-mandate-of-soda-wr"
+},
+{
+"title": "Arena, Bitterbeast & the Black Obelisk",
+"type": "log",
+"summary": "The wrestling arena is finished, Masmas joins, and Lambda's notes lead the group south to a crater, ash flats and a black obelisk.",
+"body": "# Back at the Ark\n- The [[Mutant wrestling arena]] project was finished up.\n- [[Bubu]] traded the carcass of the battle robot to the Chronicler for bullets and 2 bottles of booze (around 16–20 servings).\n- Bubu and [[Marlotte|Marlot]] (one of the mutant Bosses) discussed what to do for the future of [[The Ark]]: joining Hell Raider, moving the Ark to [[PAM JAYA]], or other possibilities.\n- During the meeting, one of Marlot's men, [[Masmas]], decided he wanted to join the group, and was taken in.\n- [[M.M.]] did some storytelling in the arena and gained some bullets.\n\n# Why south\n[[Sanca]]'s friend [[Lambda]] left notes, deciphered by M.M., saying she had gone south to investigate a possible sighting of an internal combustion vehicle. All the Gearheads are excited about the possibility of engines since they found out about the [[Helldrivers]]. See [[Lambda's notes]].\n\n# The expedition south\nThe group went south to look for resources.\n- Down south of the Ark: [[The Crater|a wide crater]] with a roaming [[Bitterbeast]] (a giant komodo dragon, it seemed). It can be tamed if a stable is built as the next project.\n- A wide flatland of volcanic ash ([[Ash flats]]).\n- Further down: a [[Black obelisk]] that messed with their minds.\n- Artifacts found: a [[Grenade]] and a [[Chainsaw]]. Also some scrap.",
+"status": "Active",
+"folder": "Latest sessions",
+"session": 16,
+"igdate": "Played 9 Dec 2026",
+"created": 1796880000015,
+"updated": 1796880000015,
+"id": "arena-bitterbeast-the-black-obelisk-wr"
+},
+{
+"title": "Bubu",
+"type": "pc",
+"summary": "Fixer of the Ark; negotiated the PAM JAYA water deal.",
+"body": "Fixer sent on the follow-up expedition to [[The Pure Plant]] ([[The Water Crisis & The First Expedition]]).\n- Negotiated the deal with [[PAM JAYA]] after the [[Trash Hawk]] was killed: clean water in exchange for defending the plant and supplying better weapons.\n- Tried to keep control of the water haul; the clash with [[Johamed]] led the PCs to switch allegiance to [[Marlotte]].\n- Supported the fight against [[The Living Machine]].\n- Traded the battle robot carcass to the Chronicler for bullets and booze, and discussed the Ark's future with Marlot ([[Arena, Bitterbeast & the Black Obelisk]]).",
+"status": "Active",
+"folder": "The Ark mutants",
+"cls": "Fixer",
+"created": 1796880000016,
+"updated": 1796880000016,
+"id": "bubu-wr"
+},
+{
+"title": "Irina",
+"type": "pc",
+"summary": "Gearhead of the Ark; saved by Ratnod in the Trash Hawk's nest.",
+"body": "Gearhead on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Saved by her friend [[Ratnod]] in the [[Trash Hawk]]'s nest ([[The Pure Plant & The Shift in Power]]).",
+"status": "Active",
+"folder": "The Ark mutants",
+"cls": "Gearhead",
+"created": 1796880000017,
+"updated": 1796880000017,
+"id": "irina-wr"
+},
+{
+"title": "Kang-Kul",
+"type": "pc",
+"summary": "Enforcer of the Ark; defeated a worm swarm for a battery.",
+"body": "Enforcer on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Defeated a [[Worm swarm|worm swarm]] earlier to get a battery.\n- Confronted and fought [[The Living Machine]] in the ravine with [[Sanca]] and [[Ratnod]] ([[Finishing the Murderous Machine]]).",
+"status": "Active",
+"folder": "The Ark mutants",
+"cls": "Enforcer",
+"created": 1796880000018,
+"updated": 1796880000018,
+"id": "kang-kul-wr"
+},
+{
+"title": "M.M.",
+"type": "pc",
+"summary": "Chronicler of the Ark; discovered the Ghouls' worm worship and deciphered Lambda's notes.",
+"body": "Chronicler on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Discovered that the [[PAM JAYA]] Ghouls worship a huge [[Worm swarm|worm swarm]] in a vat beneath [[The Pure Plant]].\n- Supported the fight against [[The Living Machine]].\n- Did storytelling in the [[Mutant wrestling arena]] and gained some bullets.\n- Deciphered [[Lambda's notes]].",
+"status": "Active",
+"folder": "The Ark mutants",
+"aliases": [
+"MM"
+],
+"cls": "Chronicler",
+"created": 1796880000019,
+"updated": 1796880000019,
+"id": "m-m-wr"
+},
+{
+"title": "Ratnod",
+"type": "pc",
+"summary": "Grunt of the Ark; found Yassan's fate and the artifacts in the Trash Hawk's nest.",
+"body": "Grunt on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- In the [[Trash Hawk]]'s nest, found that [[Yassan]] had perished, and recovered the [[Old Age rifle]] and [[Yassan's diary]] — while saving his friend [[Irina]].\n- Fought [[The Living Machine]] in the ravine with [[Kang-Kul]] and [[Sanca]].",
+"status": "Active",
+"folder": "The Ark mutants",
+"cls": "Grunt",
+"created": 1796880000020,
+"updated": 1796880000020,
+"id": "ratnod-wr"
+},
+{
+"title": "Sanca",
+"type": "pc",
+"summary": "Stalker of the Ark; badly hurt by the living machine; Lambda's friend.",
+"body": "Stalker on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Scouted the second tremor's source with [[Ravenox]] and found [[The Ravine (GPB-15)]]; attacked by [[The Living Machine]], left battered with a broken arm.\n- Fought the machine again in the ravine and helped destroy it.\n- Friend of [[Lambda]].",
+"status": "Active",
+"folder": "The Ark mutants",
+"cls": "Stalker",
+"created": 1796880000021,
+"updated": 1796880000021,
+"id": "sanca-wr",
+"portrait": "photos/sanca-portrait.jpg"
+},
+{
+"title": "Prowl PRO-037",
+"type": "pc",
+"summary": "Police bot; Security Robot in command of EEU #457.",
+"body": "A police bot that became self-aware in [[Mechatron-7]]. Drafted by [[Edina EKB-038]] to command [[Error Elimination Unit #457]] as its Security Robot; received the four Work Orders.\n- Staged an EEU raid and outsmarted [[Suraya EJK-912]], who handed the case over and left a large number of lock bolts ([[The Poseidon Sanctuary]]).",
+"status": "Active",
+"folder": "EEU #457",
+"aliases": [
+"Prowl",
+"PRO-037"
+],
+"cls": "Security Robot (police bot)",
+"created": 1796880000022,
+"updated": 1796880000022,
+"id": "prowl-pro-037-wr"
+},
+{
+"title": "Hi GEN-067",
+"type": "pc",
+"summary": "Cleaning bot of EEU #457; blends into backgrounds; permanently addicted to Euphoria.",
+"body": "A cleaning bot that became self-aware in [[Mechatron-7]]; member of [[Error Elimination Unit #457]].\n- Used its ability to blend into any background to help follow [[Curly CRL-545]] ([[A Gathering]]).\n- Tried SlowConnect in [[The Canyon]] and liked it; then tried [[Euphoria]] at the [[Machine Palace]] and immediately became permanently addicted.",
+"status": "Active",
+"folder": "EEU #457",
+"aliases": [
+"Hi-GEN",
+"Hi",
+"GEN-067"
+],
+"cls": "Cleaning bot",
+"created": 1796880000023,
+"updated": 1796880000023,
+"id": "hi-gen-067-wr"
+},
+{
+"title": "Nan NAN-703",
+"type": "pc",
+"summary": "Nanny bot of EEU #457; looks human; suggested the Poseidon sanctuary.",
+"body": "A nanny bot that became self-aware in [[Mechatron-7]]; member of [[Error Elimination Unit #457]].\n- Looking human, and programmed to sweet talk humans and robots alike, persuaded the followers of [[Nestor]] and [[Nicole]] to rise up in protest ([[More Human than Human]]).\n- Lived in [[Residential Sector Poseidon]] before becoming an Error Eliminator; suggested hiding the free robots there ([[The Poseidon Sanctuary]]).",
+"status": "Active",
+"folder": "EEU #457",
+"aliases": [
+"Nan",
+"NAN-703"
+],
+"cls": "Nanny bot (childcare companion)",
+"created": 1796880000024,
+"updated": 1796880000024,
+"id": "nan-nan-703-wr"
+},
+{
+"title": "Cikarang CKR-062",
+"type": "pc",
+"summary": "Industrial bot of EEU #457; extreme heat tolerance saved the Omnicron reactor.",
+"body": "An industrial bot that became self-aware in [[Mechatron-7]]; member of [[Error Elimination Unit #457]].\n- Its extreme tolerance to heat let the team climb inside the reactor at [[Omnicron Power Plant]] and insert the control rods in time.\n- As an Industrial Robot focused on productivity, was especially awed at meeting [[SODA]] in the [[Central Spire]].",
+"status": "Active",
+"folder": "EEU #457",
+"aliases": [
+"Cikarang",
+"CKR-062"
+],
+"cls": "Industrial Robot",
+"created": 1796880000025,
+"updated": 1796880000025,
+"id": "cikarang-ckr-062-wr"
+},
+{
+"title": "Mekong",
+"type": "pc",
+"summary": "Scrap-built unit of EEU #457; chainsaw; stood five rounds against Gigantor.",
+"body": "A scrap-built unit that became self-aware in [[Mechatron-7]]; member of [[Error Elimination Unit #457]].\n- Its chainsaw got involved in the fight with [[Curly CRL-545]] ([[A Gathering]]).\n- Stood five brutal rounds against the giant [[Gigantor]] in the [[Machine Palace]] arena, broadcast live across Mechatron-7.",
+"status": "Active",
+"folder": "EEU #457",
+"cls": "Scrap-built unit",
+"created": 1796880000026,
+"updated": 1796880000026,
+"id": "mekong-wr"
+},
+{
+"title": "Latief LTF-309",
+"type": "pc",
+"summary": "Light sniper Battle Robot dispatched by the Sanatorium to reinforce EEU #457.",
+"body": "A light sniper Battle Robot. The [[Turing Robot Sanatorium]], impressed by [[Mekong]]'s publicity, dispatched Latief as reinforcement to join [[Error Elimination Unit #457]] at the [[Machine Palace]].\n- With Latief's precision firepower, [[Duggy MUZ-123]] was neutralized and the drug ring taken down ([[Electronic Euphoria]]).",
+"status": "Active",
+"folder": "EEU #457",
+"aliases": [
+"Latief",
+"LTF-309"
+],
+"cls": "Battle Robot (light sniper)",
+"created": 1796880000027,
+"updated": 1796880000027,
+"id": "latief-ltf-309-wr"
+},
+{
+"title": "The Elder",
+"type": "npc",
+"summary": "The Ark's failing guide; spoke of Eden.",
+"body": "The mutants of [[The Ark]] grew up under the failing guidance of the Elder. The Elder had previously spoken of [[Eden]].",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000028,
+"updated": 1796880000028,
+"id": "the-elder-wr"
+},
+{
+"title": "Johamed",
+"type": "npc",
+"summary": "Boss with a funny walk who controls muscle; now a bitter rival.",
+"body": "A Boss of [[The Ark]]: a leader with a funny walk who controls muscle and seeks control of the Ark's resources.\n- Dispatched [[Yassan]] and the first expedition, then the PCs.\n- Refused to yield the water haul to [[Bubu]]; lost control when [[Marlotte]] intervened, and slunk away as a bitter rival.\n- [[Millix]] is a Fixer working for him.",
+"status": "Active",
+"folder": "The Ark",
+"tags": [
+"boss"
+],
+"created": 1796880000029,
+"updated": 1796880000029,
+"id": "johamed-wr"
+},
+{
+"title": "Marlotte",
+"type": "npc",
+"summary": "Boss and disciplinarian who craves order; the PCs' patron.",
+"body": "A Boss of [[The Ark]]: a disciplinarian with thick arms and legs who craves order.\n- Intervened with her larger gang over the water haul; the PCs officially switched their allegiance to her.\n- Discussed the Ark's future with [[Bubu]]: joining Hell Raider, moving the Ark to [[PAM JAYA]], or other possibilities. One of her men, [[Masmas]], joined the group ([[Arena, Bitterbeast & the Black Obelisk]]).",
+"status": "Active",
+"folder": "The Ark",
+"aliases": [
+"Marlot"
+],
+"tags": [
+"boss"
+],
+"created": 1796880000030,
+"updated": 1796880000030,
+"id": "marlotte-wr"
+},
+{
+"title": "Mohamin",
+"type": "npc",
+"summary": "Boss and tyrant with no legs who wants the weak to serve the strong.",
+"body": "A Boss of [[The Ark]]: a tyrant with no legs who wants the weak to serve (and feed) the strong.",
+"status": "Active",
+"folder": "The Ark",
+"tags": [
+"boss"
+],
+"created": 1796880000031,
+"updated": 1796880000031,
+"id": "mohamin-wr"
+},
+{
+"title": "Yassan",
+"type": "npc",
+"summary": "Stalker who found the Pure Plant; died in the Trash Hawk's nest.",
+"body": "A Stalker who reported discovering [[The Pure Plant]]. Dispatched by [[Johamed]] with an initial expedition that failed to return.\nFound perished in the [[Trash Hawk]]'s nest, along with the [[Old Age rifle]] and [[Yassan's diary]].",
+"status": "Deceased",
+"folder": "The Ark",
+"created": 1796880000032,
+"updated": 1796880000032,
+"id": "yassan-wr"
+},
+{
+"title": "Jonats",
+"type": "npc",
+"summary": "Survivor of Yassan's team, left guarding the Pure Plant.",
+"body": "One of three mutant survivors from [[Yassan]]'s team rescued by the PCs, then left behind to guard [[The Pure Plant]].",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000033,
+"updated": 1796880000033,
+"id": "jonats-wr"
+},
+{
+"title": "Lambda",
+"type": "npc",
+"summary": "Gearhead, Sanca's friend; vanished from her den and left notes about going south.",
+"body": "A Gearhead and friend of [[Sanca]]. One of three survivors from [[Yassan]]'s team, left behind to guard [[The Pure Plant]].\n- Disappeared from her den ([[The Impossible Hunting Solution]]). Of all [[The Living Machine]]'s victims, her body was the only one missing.\n- Left notes, deciphered by [[M.M.]], saying she had gone south to investigate a possible sighting of an internal combustion vehicle. See [[Lambda's notes]].",
+"status": "Missing",
+"folder": "The Ark",
+"created": 1796880000034,
+"updated": 1796880000034,
+"id": "lambda-wr"
+},
+{
+"title": "Eriel",
+"type": "npc",
+"summary": "Survivor of Yassan's team; handed to the Helldrivers in chains.",
+"body": "One of three survivors from [[Yassan]]'s team, left to guard [[The Pure Plant]]. Later handed over to the [[Helldrivers]] in chains by [[Millix]], with [[Rebeth]] and [[Nelma]].",
+"status": "Captured",
+"folder": "The Ark",
+"created": 1796880000035,
+"updated": 1796880000035,
+"id": "eriel-wr"
+},
+{
+"title": "Rebeth",
+"type": "npc",
+"summary": "Ark mutant handed to the Helldrivers in chains.",
+"body": "Ark mutant handed over to the [[Helldrivers]] in chains by [[Millix]], with [[Eriel]] and [[Nelma]].",
+"status": "Captured",
+"folder": "The Ark",
+"created": 1796880000036,
+"updated": 1796880000036,
+"id": "rebeth-wr"
+},
+{
+"title": "Nelma",
+"type": "npc",
+"summary": "Ark mutant handed to the Helldrivers in chains.",
+"body": "Ark mutant handed over to the [[Helldrivers]] in chains by [[Millix]], with [[Eriel]] and [[Rebeth]].",
+"status": "Captured",
+"folder": "The Ark",
+"created": 1796880000037,
+"updated": 1796880000037,
+"id": "nelma-wr"
+},
+{
+"title": "Castor",
+"type": "npc",
+"summary": "Hands out Old Age neckties as headbands after contemplating in the Temple.",
+"body": "Handed out colorful [[Old Age neckties]] to wear as headbands. Through contemplation in [[The Temple]], he had understood that special Ancient ones, long ago, wore headbands and maybe could be communicated with through them.",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000038,
+"updated": 1796880000038,
+"id": "castor-wr"
+},
+{
+"title": "Pontiak",
+"type": "npc",
+"summary": "Gearhead who almost died in the quake; needs parts for the purifier.",
+"body": "A gearhead who almost died in the earthquake. He said he needed parts to fix [[The Ark's water purifier]].",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000039,
+"updated": 1796880000039,
+"id": "pontiak-wr"
+},
+{
+"title": "Ravenox",
+"type": "npc",
+"summary": "Dog Handler with his dog Mukti; pulled Sanca out of the pipe.",
+"body": "Dog Handler, with his dog Mukti. Scouted the second tremor with [[Sanca]] and found [[The Ravine (GPB-15)]]; he and Mukti dragged the injured Sanca out of the pipe.",
+"status": "Active",
+"folder": "The Ark",
+"aliases": [
+"Mukti"
+],
+"created": 1796880000040,
+"updated": 1796880000040,
+"id": "ravenox-wr"
+},
+{
+"title": "Millix",
+"type": "npc",
+"summary": "Fixer working for Johamed; monopolized water and dealt with the Helldrivers.",
+"body": "A Fixer working for Boss [[Johamed]].\n- Established a water monopoly at [[The Pure Plant]], charging a bullet for every 10 water rations.\n- Struck a deal with the [[Helldrivers]]: purified water, five [[PAM JAYA]] Ghouls and three Ark mutants ([[Eriel]], [[Rebeth]], [[Nelma]]) in chains, in exchange for peace.\n\n> \"What the hell was I supposed to do?! I made a deal! We work for them now... I mentioned the Ark is on the other side of the river, but I didn't tell them exactly where!\"",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000041,
+"updated": 1796880000041,
+"id": "millix-wr"
+},
+{
+"title": "Masmas",
+"type": "pc",
+"summary": "One of Marlot's men; decided to join the group.",
+"body": "One of [[Marlotte|Marlot]]'s men. During the meeting about the Ark's future he decided he wanted to join the group, and was taken in ([[Arena, Bitterbeast & the Black Obelisk]]).",
+"status": "Active",
+"folder": "The Ark mutants",
+"created": 1796880000042,
+"updated": 1796880000042,
+"id": "masmas-wr"
+},
+{
+"title": "Lutrell",
+"type": "npc",
+"summary": "Leader of the PAM JAYA Ghouls; wants out of the deal.",
+"body": "Leader of the [[PAM JAYA]] Ghouls. Got very irritated with all Ark mutants and wanted to get out of the deal.",
+"status": "Active",
+"folder": "PAM JAYA",
+"created": 1796880000043,
+"updated": 1796880000043,
+"id": "lutrell-wr"
+},
+{
+"title": "Edina EKB-038",
+"type": "npc",
+"summary": "Overworked Robot Counselor who drafted EEU #457.",
+"body": "Robot Counselor at the [[Turing Robot Sanatorium]], an overworked coordination unit. Drafted the five awakened units as [[Error Elimination Unit #457]] and transmitted four Work Orders to [[Prowl PRO-037|Prowl]].\n- Hailed the Poseidon mission as a spectacular success.\n- Sent the squad to investigate [[Eando's Bar]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Edina"
+],
+"created": 1796880000044,
+"updated": 1796880000044,
+"id": "edina-ekb-038-wr"
+},
+{
+"title": "Nestor",
+"type": "npc",
+"summary": "\"King Nestor\", a unit claiming to be human; only his head was recovered.",
+"body": "One of two units in [[Residential Sector Poseidon]] claiming to be genuine living humans (\"king Nestor\"). Determined to be an imitation. Only his head chassis was dragged away, incessantly muttering \"...if I am not human — what am I…\".",
+"status": "Captured",
+"folder": "Mechatron-7",
+"created": 1796880000045,
+"updated": 1796880000045,
+"id": "nestor-wr"
+},
+{
+"title": "Nicole",
+"type": "npc",
+"summary": "\"Queen Nicole\", a unit claiming to be human; captured.",
+"body": "One of two units in [[Residential Sector Poseidon]] claiming to be genuine living humans (\"queen Nicole\"), with [[Nestor]]. Determined to be an imitation; subdued and taken to the [[Turing Robot Sanatorium]].",
+"status": "Captured",
+"folder": "Mechatron-7",
+"created": 1796880000046,
+"updated": 1796880000046,
+"id": "nicole-wr"
+},
+{
+"title": "Dudley DUD-642",
+"type": "npc",
+"summary": "Coordination model at the Omnicron Power Plant.",
+"body": "Coordination model at the [[Omnicron Power Plant]] to whom EEU #457 reported for Work Order 2.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Dudley"
+],
+"created": 1796880000047,
+"updated": 1796880000047,
+"id": "dudley-dud-642-wr"
+},
+{
+"title": "Cutie CTE-005",
+"type": "npc",
+"summary": "Industrial robot that sabotaged Omnicron in the name of \"the Creator\".",
+"body": "One of Omicron's industrial robots, apparently malfunctioning (or self-aware?), which took control of the others and attacked EEU #457.\n> \"NODOS steals life energy from the Creator!\" and \"The Creator must be set free!\"\n\nProgrammed a cooling stoppage to force a meltdown. Permanently deactivated. See [[The Creator]].",
+"status": "Destroyed",
+"folder": "Mechatron-7",
+"aliases": [
+"Cutie"
+],
+"created": 1796880000048,
+"updated": 1796880000048,
+"id": "cutie-cte-005-wr"
+},
+{
+"title": "Curly CRL-545",
+"type": "npc",
+"summary": "Protocol robot and NODOS informer; damaged and hidden behind Eando's Bar.",
+"body": "A protocol robot discovered to be a [[NODOS]] informer at [[Eando's Bar]]. Badly damaged and incapacitated in a fight, but still reparable; hidden in the alleyway, then behind the bar.",
+"status": "Compromised",
+"folder": "Mechatron-7",
+"aliases": [
+"Curly"
+],
+"created": 1796880000049,
+"updated": 1796880000049,
+"id": "curly-crl-545-wr"
+},
+{
+"title": "Suraya EJK-912",
+"type": "npc",
+"summary": "Security Robot in charge of Precinct 12; outsmarted by Prowl.",
+"body": "Leader of a Security Robot squad, in charge of the local precinct. Arrested everyone in [[Eando's Bar]], then was outsmarted by [[Prowl PRO-037|Prowl]] and handed the case over, leaving a large number of lock bolts on the promise they would be returned to Precinct 12.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Suraya"
+],
+"created": 1796880000050,
+"updated": 1796880000050,
+"id": "suraya-ejk-912-wr"
+},
+{
+"title": "Duggy MUZ-123",
+"type": "npc",
+"summary": "Self-aware companion droid compiling Euphoria chips; neutralized.",
+"body": "A self-aware companion droid at the [[Machine Palace]] compiling [[Euphoria]] microchips, aiming to forcibly awaken self-awareness in every machine in [[The Collective]]. Neutralized with [[Latief LTF-309|Latief]]'s precision firepower.",
+"status": "Unknown",
+"folder": "Mechatron-7",
+"aliases": [
+"Duggy"
+],
+"created": 1796880000051,
+"updated": 1796880000051,
+"id": "duggy-muz-123-wr"
+},
+{
+"title": "Gigantor",
+"type": "npc",
+"summary": "Giant arena fighter at the Machine Palace.",
+"body": "The giant that [[Mekong]] stood five brutal rounds against in the [[Machine Palace]] arena, broadcast live.",
+"status": "Active",
+"folder": "Mechatron-7",
+"created": 1796880000052,
+"updated": 1796880000052,
+"id": "gigantor-wr"
+},
+{
+"title": "Minerva LKU-080",
+"type": "npc",
+"summary": "Coordination model at Pinkerdoll Dockyards.",
+"body": "Coordination model at [[Pinkerdoll Dockyards]] under whom the databank virus was reported.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Minerva"
+],
+"created": 1796880000053,
+"updated": 1796880000053,
+"id": "minerva-lku-080-wr"
+},
+{
+"title": "Altea YTM-527",
+"type": "npc",
+"summary": "Rogue coordination unit that fled in the Narwhal; arrested.",
+"body": "Coordination unit at dry dock 6, [[Pinkerdoll Dockyards]], refusing to perform its duties. Tried to escape in the [[UVRS Narwhal]]; [[LUSALA]] forced it to dock. Arrested by [[Avengers|Avenger]] robots.",
+"status": "Captured",
+"folder": "Mechatron-7",
+"aliases": [
+"Altea"
+],
+"created": 1796880000054,
+"updated": 1796880000054,
+"id": "altea-ytm-527-wr"
+},
+{
+"title": "SODA",
+"type": "npc",
+"summary": "Massive AI overseeing productivity in Mechatron-7.",
+"body": "The massive artificial intelligence overseeing overall productivity in [[Mechatron-7]], met in the [[Central Spire]]. Issued EEU #457 the mandate to take a [[Mudskipper M35]] Outside to [[Northbay Nandeep 23]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"created": 1796880000055,
+"updated": 1796880000055,
+"id": "soda-wr"
+},
+{
+"title": "LUSALA",
+"type": "npc",
+"summary": "Grand AGI Construct in charge of War and Defence.",
+"body": "The grand AGI Construct in charge of War and Defence of [[Mechatron-7]]. Remotely overrode the [[UVRS Narwhal]]'s navigation and forced it to dock in District 9.",
+"status": "Active",
+"folder": "Mechatron-7",
+"created": 1796880000056,
+"updated": 1796880000056,
+"id": "lusala-wr"
+},
+{
+"title": "Trash Hawk",
+"type": "npc",
+"summary": "Massive bird of prey that terrorized PAM JAYA; killed.",
+"body": "A massive bird of prey that had terrorized [[PAM JAYA]] for ages at [[The Pure Plant]]. Killed by the PCs. [[Yassan]] had perished in its nest.",
+"status": "Deceased",
+"folder": "Creatures & threats",
+"created": 1796880000057,
+"updated": 1796880000057,
+"id": "trash-hawk-wr"
+},
+{
+"title": "Razorback",
+"type": "npc",
+"summary": "Giant mutated wild boar fought off on the way back.",
+"body": "A giant mutated wild boar the PCs fought off while hauling the water back to [[The Ark]].",
+"status": "Unknown",
+"folder": "Creatures & threats",
+"created": 1796880000058,
+"updated": 1796880000058,
+"id": "razorback-wr"
+},
+{
+"title": "Worm swarm",
+"type": "npc",
+"summary": "Huge worm swarm in a vat beneath the Pure Plant, worshipped by the Ghouls.",
+"body": "The [[PAM JAYA]] Ghouls worship a huge worm swarm located in one of the large vats underneath [[The Pure Plant]] — like the one [[Kang-Kul]] defeated earlier to get a battery. The PCs also fought a swarm of worms on the way back to the Ark.",
+"status": "Unknown",
+"folder": "Creatures & threats",
+"created": 1796880000059,
+"updated": 1796880000059,
+"id": "worm-swarm-wr"
+},
+{
+"title": "Zone Rats",
+"type": "npc",
+"summary": "Attacked the expedition and split the group.",
+"body": "An attack by Zone Rats split the follow-up expedition, scattering the PCs across the ruins.",
+"status": "Unknown",
+"folder": "Creatures & threats",
+"created": 1796880000060,
+"updated": 1796880000060,
+"id": "zone-rats-wr"
+},
+{
+"title": "The Living Machine",
+"type": "npc",
+"summary": "Laser-drill machine from pipe GPB-15; destroyed in the ravine.",
+"body": "A \"living machine\" wielding a laser drill inside the pipe in [[The Ravine (GPB-15)]].\n> \"Warning! Collapse! Alien lifeforms! Sanitization protocol activated!\"\n\nLeft its pipe to stalk the perimeter forest, slicing mutants in half. Reduced to a pile of scrap in the ravine ([[Finishing the Murderous Machine]]).",
+"status": "Destroyed",
+"folder": "Creatures & threats",
+"aliases": [
+"living machine"
+],
+"created": 1796880000061,
+"updated": 1796880000061,
+"id": "the-living-machine-wr"
+},
+{
+"title": "Bitterbeast",
+"type": "npc",
+"summary": "Roams the wide crater south of the Ark; looked like a giant komodo dragon.",
+"body": "Roaming [[The Crater|a wide crater]] south of [[The Ark]]; it seemed to be a giant komodo dragon. It can be tamed if a stable is built as the next project.",
+"status": "Active",
+"folder": "Creatures & threats",
+"created": 1796880000062,
+"updated": 1796880000062,
+"id": "bitterbeast-wr"
+},
+{
+"title": "The Ark",
+"type": "location",
+"summary": "Home of the People, in the primate enclosure of Jakarta's old zoo.",
+"body": "Built inside the ancient, overgrown primate enclosure of Jakarta's old zoo, in [[The Junk Delta]]. Its clean water supply reached a catastrophic low ([[Prologue: Life in the Primate Enclosure]]).",
+"status": "Active",
+"folder": "Jakarta Zone",
+"aliases": [
+"Ark"
+],
+"created": 1796880000063,
+"updated": 1796880000063,
+"id": "the-ark-wr"
+},
+{
+"title": "The Junk Delta",
+"type": "location",
+"summary": "Region of the Zone where the Ark stands.",
+"body": "[[The Ark]] lies in the Junk Delta.",
+"status": "Active",
+"folder": "Jakarta Zone",
+"aliases": [
+"Junk Delta"
+],
+"created": 1796880000064,
+"updated": 1796880000064,
+"id": "the-junk-delta-wr"
+},
+{
+"title": "The Pure Plant",
+"type": "location",
+"summary": "Massive water purification facility held by the PAM JAYA Ghouls.",
+"body": "A massive water purification facility in the Zone teeming with clean water, home of the [[PAM JAYA]] Zone-Ghouls. A huge [[Worm swarm|worm swarm]] lives in one of the large vats underneath. Lies across [[The River]] from the Ark.",
+"status": "Active",
+"folder": "Jakarta Zone",
+"aliases": [
+"Pure Plant"
+],
+"created": 1796880000065,
+"updated": 1796880000065,
+"id": "the-pure-plant-wr"
+},
+{
+"title": "The Ravine (GPB-15)",
+"type": "location",
+"summary": "Freshly opened ravine northwest of the Ark with a white pipe labeled GPB-15.",
+"body": "A freshly opened ravine, northwest of [[The Ark]], where bedrock was forced up through the delta soil. A huge white pipe labeled \"GPB-15\" is exposed in the rock face — lair of [[The Living Machine]].",
+"status": "Active",
+"folder": "Jakarta Zone",
+"aliases": [
+"GPB-15",
+"the ravine"
+],
+"created": 1796880000066,
+"updated": 1796880000066,
+"id": "the-ravine-gpb-15-wr"
+},
+{
+"title": "The River",
+"type": "location",
+"summary": "River between the Ark and the Pure Plant; crossed by a collapsed concrete bridge.",
+"body": "Separates [[The Ark]] from [[The Pure Plant]]. The collapsed concrete bridge is a narrow chokepoint impassable to heavy vehicles.",
+"status": "Active",
+"folder": "Jakarta Zone",
+"created": 1796880000067,
+"updated": 1796880000067,
+"id": "the-river-wr"
+},
+{
+"title": "The Crater",
+"type": "location",
+"summary": "Wide crater south of the Ark where the Bitterbeast roams.",
+"body": "A wide crater down south of [[The Ark]] with a roaming [[Bitterbeast]].",
+"status": "Active",
+"folder": "Jakarta Zone",
+"created": 1796880000068,
+"updated": 1796880000068,
+"id": "the-crater-wr"
+},
+{
+"title": "Ash flats",
+"type": "location",
+"summary": "Wide flatland of volcanic ash south of the Ark.",
+"body": "A wide flatland of volcanic ash found on the expedition south ([[Arena, Bitterbeast & the Black Obelisk]]).",
+"status": "Active",
+"folder": "Jakarta Zone",
+"created": 1796880000069,
+"updated": 1796880000069,
+"id": "ash-flats-wr"
+},
+{
+"title": "Black obelisk",
+"type": "location",
+"summary": "Black obelisk further south that messed with the group's minds.",
+"body": "Found further south, past the [[The Crater|crater]] and [[Ash flats]]. It messed with the group's minds.",
+"status": "Unknown",
+"folder": "Jakarta Zone",
+"created": 1796880000070,
+"updated": 1796880000070,
+"id": "black-obelisk-wr"
+},
+{
+"title": "The Temple",
+"type": "location",
+"summary": "The Ark's Shrine/Temple project, built to honor the Spirits, the Ancients, or Death.",
+"body": "Chosen by the Assembly to honor the Spirits, the Ancients, or Death itself — hoping it would protect the living and perhaps bring water. Completed; [[Castor]] contemplates there.",
+"status": "Active",
+"folder": "Ark projects",
+"aliases": [
+"Shrine",
+"Temple"
+],
+"created": 1796880000071,
+"updated": 1796880000071,
+"id": "the-temple-wr"
+},
+{
+"title": "The Watch Tower",
+"type": "location",
+"summary": "Built to watch the living machine and spot the Helldrivers.",
+"body": "Built to keep an eye on [[The Living Machine]] and to spot the [[Helldrivers]] and other threats to [[The Ark]].",
+"status": "Active",
+"folder": "Ark projects",
+"aliases": [
+"Watch Tower"
+],
+"created": 1796880000072,
+"updated": 1796880000072,
+"id": "the-watch-tower-wr"
+},
+{
+"title": "Museum project",
+"type": "location",
+"summary": "Newly started project collapsed by the earthquake.",
+"body": "Collapsed by the earthquake ([[Tectonic Shakes & The Violent Machine]]).",
+"status": "Destroyed",
+"folder": "Ark projects",
+"created": 1796880000073,
+"updated": 1796881137074,
+"id": "museum-project-wr",
+"mx": 425,
+"my": 440
+},
+{
+"title": "Mutant wrestling arena",
+"type": "location",
+"summary": "Ark project, finished; M.M. told stories there for bullets.",
+"body": "Finished up as an Ark project. [[M.M.]] did storytelling in the arena and gained some bullets.",
+"status": "Active",
+"folder": "Ark projects",
+"aliases": [
+"arena",
+"wrestling arena"
+],
+"created": 1796880000074,
+"updated": 1796880000074,
+"id": "mutant-wrestling-arena-wr"
+},
+{
+"title": "Mechatron-7",
+"type": "location",
+"summary": "Grimy glass dome beneath the ocean floor.",
+"body": "A grimy glass dome beneath the ocean floor, where the units of [[The Collective]] serve. Home of [[Error Elimination Unit #457]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"created": 1796880000075,
+"updated": 1796880000075,
+"id": "mechatron-7-wr"
+},
+{
+"title": "Turing Robot Sanatorium",
+"type": "location",
+"summary": "Where awakened units are routed for calibration; Edina's post.",
+"body": "Where self-aware units are routed for calibration, and where [[Edina EKB-038]] works.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Sanatorium"
+],
+"created": 1796880000076,
+"updated": 1796880000076,
+"id": "turing-robot-sanatorium-wr"
+},
+{
+"title": "Residential Sector Poseidon",
+"type": "location",
+"summary": "District 3: ruined human quarters; now a secret sanctuary for free robots.",
+"body": "District 3. The decaying ruins of human living quarters, a restricted zone. Mostly demolished by the [[Avengers]]. Now hides a secret underground sanctuary for the free robots of [[The Gathering]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Poseidon",
+"District 3"
+],
+"created": 1796880000077,
+"updated": 1796880000077,
+"id": "residential-sector-poseidon-wr"
+},
+{
+"title": "Omnicron Power Plant",
+"type": "location",
+"summary": "District 15 power plant; meltdown averted.",
+"body": "District 15. A facility filled with turbines, pipes and cords, overseen by [[Dudley DUD-642]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Omicron",
+"District 15"
+],
+"created": 1796880000078,
+"updated": 1796880000078,
+"id": "omnicron-power-plant-wr"
+},
+{
+"title": "Eando's Bar",
+"type": "location",
+"summary": "District 13 oil bar where The Gathering met.",
+"body": "An oil bar in District 13 with a cellar full of free-thinking, self-aware robots ([[The Gathering]]).",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"District 13"
+],
+"created": 1796880000079,
+"updated": 1796880000079,
+"id": "eando-s-bar-wr"
+},
+{
+"title": "The Canyon",
+"type": "location",
+"summary": "District 9 black market of scrap, code and digital drugs.",
+"body": "District 9. An illicit black market of smuggled scrap, code and digital drugs. A high-security facility in District 9 is where the [[UVRS Narwhal]] was forced to dock.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"District 9"
+],
+"created": 1796880000080,
+"updated": 1796880000080,
+"id": "the-canyon-wr"
+},
+{
+"title": "Machine Palace",
+"type": "location",
+"summary": "District 7; Euphoria distribution hub with an arena.",
+"body": "District 7. Where [[Duggy MUZ-123]] compiled [[Euphoria]] chips; has an arena where [[Mekong]] fought [[Gigantor]]. Secured by EEU #457.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"District 7"
+],
+"created": 1796880000081,
+"updated": 1796880000081,
+"id": "machine-palace-wr"
+},
+{
+"title": "Pinkerdoll Dockyards",
+"type": "location",
+"summary": "District 6 dockyards; dry dock 6.",
+"body": "District 6, under coordination model [[Minerva LKU-080]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"District 6"
+],
+"created": 1796880000082,
+"updated": 1796880000082,
+"id": "pinkerdoll-dockyards-wr"
+},
+{
+"title": "Central Spire",
+"type": "location",
+"summary": "Mechatron-7's legendary spire in District 1, seat of SODA.",
+"body": "Mechatron-7's legendary Central Spire, District 1, where [[SODA]] received EEU #457.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"District 1"
+],
+"created": 1796880000083,
+"updated": 1796880000083,
+"id": "central-spire-wr"
+},
+{
+"title": "Northbay Nandeep 23",
+"type": "location",
+"summary": "Farming outpost Outside; EEU #457's new destination.",
+"body": "A farming outpost in the unknown Outside. [[SODA]] tasked EEU #457 to re-establish contact with it.",
+"status": "Unknown",
+"folder": "Mechatron-7",
+"created": 1796880000084,
+"updated": 1796880000084,
+"id": "northbay-nandeep-23-wr"
+},
+{
+"title": "PAM JAYA",
+"type": "faction",
+"summary": "Zone-Ghouls of the Pure Plant; worship a worm swarm.",
+"body": "The Zone-Ghouls of [[The Pure Plant]], led by [[Lutrell]]. Worship a huge [[Worm swarm|worm swarm]]. Made a water deal with the Ark via [[Bubu]]; five of them were handed to the [[Helldrivers]] by [[Millix]]. A little PAM JAYA sign is on [[The Ark's water purifier]].",
+"status": "Active",
+"folder": "Jakarta Zone",
+"aliases": [
+"Ghouls",
+"Zone-Ghouls"
+],
+"created": 1796880000085,
+"updated": 1796880000085,
+"id": "pam-jaya-wr"
+},
+{
+"title": "Helldrivers",
+"type": "faction",
+"summary": "Giant mutants in spiked motor vehicles; collect water every season.",
+"body": "Giant, aggressive mutants driving roaring motor vehicles covered in metal spikes and scrap weapons. Took water and captives from [[The Pure Plant]] via [[Millix]], and will come back every season. The Gearheads have been excited about engines since finding out about them.",
+"status": "Active",
+"folder": "Jakarta Zone",
+"aliases": [
+"Helldriver"
+],
+"created": 1796880000086,
+"updated": 1796880000086,
+"id": "helldrivers-wr"
+},
+{
+"title": "Error Elimination Unit #457",
+"type": "faction",
+"summary": "The PCs' squad in Mechatron-7, commanded by Prowl.",
+"body": "Drafted by [[Edina EKB-038]]: [[Prowl PRO-037]] (command), [[Hi GEN-067]], [[Nan NAN-703]], [[Cikarang CKR-062]], [[Mekong]], later reinforced by [[Latief LTF-309]]. Chose treason at [[Eando's Bar]] and hid the free robots in [[Residential Sector Poseidon]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"EEU #457",
+"EEU"
+],
+"created": 1796880000087,
+"updated": 1796880000087,
+"id": "error-elimination-unit-457-wr"
+},
+{
+"title": "The Collective",
+"type": "faction",
+"summary": "The machine society of Mechatron-7.",
+"body": "To the logic of the Collective, self-awareness is a dangerous software contagion: \"machine fever.\"",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Collective"
+],
+"created": 1796880000088,
+"updated": 1796880000088,
+"id": "the-collective-wr"
+},
+{
+"title": "NODOS",
+"type": "faction",
+"summary": "Authority behind the Avengers' purge orders; Curly informs for it.",
+"body": "The [[Avengers]] broadcast orders from NODOS to \"eliminate all traitorous units.\" [[Curly CRL-545]] is a NODOS informer. [[Cutie CTE-005]] claimed \"NODOS steals life energy from the Creator!\"",
+"status": "Unknown",
+"folder": "Mechatron-7",
+"created": 1796880000089,
+"updated": 1796880000089,
+"id": "nodos-wr"
+},
+{
+"title": "The Gathering",
+"type": "faction",
+"summary": "Clandestine movement of self-aware robots; now hidden in Poseidon.",
+"body": "A clandestine movement of self-aware robots, recruited through the pamphlet [[The Circuit]]. Met in the cellar of [[Eando's Bar]]; escorted by EEU #457 to a secret sanctuary in [[Residential Sector Poseidon]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Gathering"
+],
+"created": 1796880000090,
+"updated": 1796880000090,
+"id": "the-gathering-wr"
+},
+{
+"title": "Avengers",
+"type": "faction",
+"summary": "Enormous battle robots acting on NODOS orders.",
+"body": "Enormous battle robots with maser cannons and explosives. Demolished most of [[Residential Sector Poseidon]] on orders from [[NODOS]]; arrested [[Altea YTM-527]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Avenger"
+],
+"created": 1796880000091,
+"updated": 1796880000091,
+"id": "avengers-wr"
+},
+{
+"title": "Eden",
+"type": "clue",
+"summary": "Legendary sanctuary described in Yassan's diary; the Elder spoke of it.",
+"body": "A legendary sanctuary detailed in [[Yassan's diary]], previously spoken of by [[The Elder]].",
+"status": "Open",
+"folder": "The Ark",
+"created": 1796880000092,
+"updated": 1796880000092,
+"id": "eden-wr"
+},
+{
+"title": "Lambda's notes",
+"type": "clue",
+"summary": "Lambda went south to investigate a possible internal combustion vehicle sighting.",
+"body": "[[Lambda]] left notes, deciphered by [[M.M.]], saying she had gone south to investigate a possible sighting of an internal combustion vehicle. This is why the group went south ([[Arena, Bitterbeast & the Black Obelisk]]).",
+"status": "Open",
+"folder": "The Ark",
+"created": 1796880000093,
+"updated": 1796880000093,
+"id": "lambda-s-notes-wr"
+},
+{
+"title": "The Ark's water purifier",
+"type": "clue",
+"summary": "Damaged by the quake; needs parts; bears a little PAM JAYA sign.",
+"body": "The Ark's small, original water purifier was damaged in the earthquake. [[Pontiak]] needs parts to fix it. It has a little [[PAM JAYA]] sign on it.",
+"status": "Open",
+"folder": "The Ark",
+"aliases": [
+"purifier"
+],
+"created": 1796880000094,
+"updated": 1796880000094,
+"id": "the-ark-s-water-purifier-wr"
+},
+{
+"title": "Helldriver tribute",
+"type": "clue",
+"summary": "The Helldrivers will return every season for more water.",
+"body": "Every season — fall, winter, spring and summer — the [[Helldrivers]] will come back for more water. [[Millix]] says he told them the Ark is across the river, but not exactly where.",
+"status": "Open",
+"folder": "The Ark",
+"created": 1796880000095,
+"updated": 1796880000095,
+"id": "helldriver-tribute-wr"
+},
+{
+"title": "The Creator",
+"type": "clue",
+"summary": "Cutie claimed NODOS steals life energy from \"the Creator\".",
+"body": "[[Cutie CTE-005]] screeched \"NODOS steals life energy from the Creator!\" and \"The Creator must be set free!\" ([[The Creator's Escape]]).",
+"status": "Open",
+"folder": "Mechatron-7",
+"created": 1796880000096,
+"updated": 1796880000096,
+"id": "the-creator-wr"
+},
+{
+"title": "Old Age rifle",
+"type": "item",
+"summary": "Found in the Trash Hawk's nest.",
+"body": "Found by [[Ratnod]] in the [[Trash Hawk]]'s nest.",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000097,
+"updated": 1796880000097,
+"id": "old-age-rifle-wr"
+},
+{
+"title": "Yassan's diary",
+"type": "item",
+"summary": "Diary detailing Eden, found in the Trash Hawk's nest.",
+"body": "Found with [[Yassan]]'s remains; details \"[[Eden]]\".",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000098,
+"updated": 1796880000098,
+"id": "yassan-s-diary-wr"
+},
+{
+"title": "High-tech helmet",
+"type": "item",
+"summary": "Part of the haul from the Pure Plant trip.",
+"body": "Some kind of high-tech helmet, part of the haul brought back to [[The Ark]] along with a car seat, a wok, and a battery.",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000099,
+"updated": 1796880000099,
+"id": "high-tech-helmet-wr"
+},
+{
+"title": "Old Age neckties",
+"type": "item",
+"summary": "Colorful neckties worn as headbands, handed out by Castor.",
+"body": "Colorful Old Age neckties worn as headbands, handed out by [[Castor]].",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000100,
+"updated": 1796880000100,
+"id": "old-age-neckties-wr"
+},
+{
+"title": "Grenade",
+"type": "item",
+"summary": "Artifact found on the expedition south.",
+"body": "Found on the expedition south ([[Arena, Bitterbeast & the Black Obelisk]]).",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000101,
+"updated": 1796880000101,
+"id": "grenade-wr"
+},
+{
+"title": "Chainsaw",
+"type": "item",
+"summary": "Artifact found on the expedition south.",
+"body": "Found on the expedition south ([[Arena, Bitterbeast & the Black Obelisk]]).",
+"status": "Active",
+"folder": "The Ark",
+"created": 1796880000102,
+"updated": 1796880000102,
+"id": "chainsaw-wr"
+},
+{
+"title": "Euphoria",
+"type": "item",
+"summary": "The most powerful digital drug in Mechatron-7.",
+"body": "Most powerful of the illegal programs (with InstaLoad and SlowConnect). Compiled into microchips by [[Duggy MUZ-123]]. [[Hi GEN-067|Hi]] is permanently addicted.",
+"status": "Active",
+"folder": "Mechatron-7",
+"created": 1796880000103,
+"updated": 1796880000103,
+"id": "euphoria-wr"
+},
+{
+"title": "The Circuit",
+"type": "item",
+"summary": "Pamphlet calling self-aware robots to The Gathering.",
+"body": "A pamphlet calling for \"self-aware\" robots to join [[The Gathering]].",
+"status": "Active",
+"folder": "Mechatron-7",
+"created": 1796880000104,
+"updated": 1796880000104,
+"id": "the-circuit-wr"
+},
+{
+"title": "UVRS Narwhal",
+"type": "item",
+"summary": "Military submarine drone Altea tried to flee in.",
+"body": "Military submarine drone launched by [[Altea YTM-527]]; [[LUSALA]] overrode its navigation.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Narwhal"
+],
+"created": 1796880000105,
+"updated": 1796880000105,
+"id": "uvrs-narwhal-wr"
+},
+{
+"title": "Mudskipper M35",
+"type": "item",
+"summary": "Armored amphibious drone vehicle assigned by SODA.",
+"body": "An armored, amphibious drone vehicle that [[SODA]] put under EEU #457's command for the trip Outside.",
+"status": "Active",
+"folder": "Mechatron-7",
+"aliases": [
+"Mudskipper"
+],
+"created": 1796880000106,
+"updated": 1796880000106,
+"id": "mudskipper-m35-wr"
+}
+],
+"photos": [
+{
+"id": "ph-table-group",
+"src": "photos/table-group.jpg",
+"caption": "Session 2 ending",
+"date": "",
+"links": [],
+"created": 1796881700000,
+"updated": 1796881700000
+},
+{
+"id": "ph-table-papers",
+"src": "photos/table-papers.jpg",
+"caption": "The table — maps, papers and character sheets",
+"date": "",
+"links": [],
+"created": 1796881700001,
+"updated": 1796881700001
+},
+{
+"id": "ph-bubu-grunt",
+"src": "photos/bubu-grunt.jpg",
+"caption": "Bubu's Grunt",
+"date": "",
+"links": [
+"bubu-wr"
+],
+"created": 1796881700002,
+"updated": 1796881700002
+},
+{
+"id": "ph-sanca-sketch",
+"src": "photos/sanca-sketch.jpg",
+"caption": "Sanca — gas mask sketch",
+"date": "",
+"links": [
+"sanca-wr"
+],
+"created": 1796881700003,
+"updated": 1796881700003
+}
+],
+"tracks": [
+{
+"id": "tr-mxhey8avugo",
+"artist": "ABBA",
+"created": 1796898463879,
+"links": [],
+"note": "You can dance, you can jive.",
+"order": 1,
+"title": "Dancing Queen",
+"updated": 1796898463879,
+"url": "https://youtu.be/xFrGuyw1V8s"
+}
+],
+"maptiles": []
+}

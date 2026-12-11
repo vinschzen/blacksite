@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DAZ / Control</title>
+<link rel="icon" href="../garuda.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="../config.js"></script>
+<script src="../js/fb.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#0c0c0b;--p:#131311;--p2:#1a1917;--ink:#efe5cf;--dim:#a39b8b;--mute:#6a655b;--ln:rgba(239,229,207,.14);--ln2:rgba(239,229,207,.34);--red:#ff4d2e;--ok:#9fd38a;--sans:"Archivo",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--sans)}
+.mono,button,input,textarea,select,label,th,td,.k{font-family:var(--mono)}
+.gate{min-height:100vh;display:grid;place-items:center;padding:24px}
+.gate form{width:min(380px,100%);display:grid;gap:14px;text-align:center}
+.gate img{width:64px;margin:0 auto;opacity:.9}
+.gate h1{font:800 13px var(--mono);letter-spacing:.3em;text-transform:uppercase;margin:0;color:var(--dim)}
+input,textarea,select{width:100%;background:var(--p);border:1px solid var(--ln2);color:var(--ink);padding:10px 12px;font-size:13px;border-radius:2px;outline:none}
+input:focus,textarea:focus{border-color:var(--ink)}
+textarea{min-height:170px;resize:vertical;line-height:1.45}
+button{background:transparent;border:1px solid var(--ln2);color:var(--ink);padding:9px 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;border-radius:2px}
+button:hover{border-color:var(--ink);background:var(--p2)}button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}button.pri:hover{background:#fff}
+button.dng{border-color:rgba(255,77,46,.5);color:var(--red)}button:disabled{opacity:.4;cursor:wait}
+.msg{font:12px var(--mono);color:var(--dim);min-height:18px}.msg.err{color:var(--red)}.msg.ok{color:var(--ok)}
+header.top{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--ln);position:sticky;top:0;background:rgba(12,12,11,.94);backdrop-filter:blur(6px);z-index:5}
+header.top img{width:30px}header.top b{font:800 12px var(--mono);letter-spacing:.24em;text-transform:uppercase}
+header.top nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+header.top nav a{font:12px var(--mono);color:var(--dim);text-decoration:none;padding:6px 10px;border:1px solid transparent;text-transform:uppercase;letter-spacing:.08em}
+header.top nav a.on,header.top nav a:hover{color:var(--ink);border-color:var(--ln2)}
+main{max-width:1180px;margin:0 auto;padding:24px 22px 80px}
+h2{font:800 22px var(--sans);font-stretch:85%;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--dim);margin:0 0 20px;max-width:760px}
+.card{border:1px solid var(--ln);background:var(--p);padding:18px;border-radius:2px;margin-bottom:16px}
+.card h3{font:600 11px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin:0 0 12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}@media(max-width:760px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{border:1px solid var(--ln);background:var(--p);padding:14px 16px}
+.tile .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.tile .v{font:800 34px/1.1 var(--sans);font-stretch:80%;margin-top:6px;font-variant-numeric:tabular-nums}
+.tile .d{font:12px var(--mono);color:var(--mute)}
+.chart{position:relative}.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font:12px var(--mono);padding:5px 8px;border-radius:2px;white-space:nowrap;transform:translate(-50%,-110%);z-index:3}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 54px;gap:10px;align-items:center;font:12px var(--mono)}
+.bar .lab{position:relative;padding:6px 8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;z-index:0}
+.bar .lab i{position:absolute;inset:0 auto 0 0;background:rgba(255,77,46,.28);border-right:2px solid var(--red);border-radius:0 4px 4px 0;z-index:-1}
+.bar .n{text-align:right;color:var(--dim);font-variant-numeric:tabular-nums}
+.bar a{color:var(--ink);text-decoration:none}.bar a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--ln)}th{color:var(--dim);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:11px}
+td{font-variant-numeric:tabular-nums}.tw{overflow:auto;max-height:420px}
+.legend{display:flex;gap:14px;font:12px var(--mono);color:var(--dim);margin-top:8px}.legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+.seg{display:flex;height:14px;gap:2px;margin:8px 0}.seg i{display:block;height:100%}
+code,.pre{font:12px var(--mono);background:var(--p2);border:1px solid var(--ln);padding:1px 5px}
+.pre{display:block;white-space:pre-wrap;padding:12px;max-height:280px;overflow:auto;color:var(--dim)}
+.pill{display:inline-block;font:11px var(--mono);padding:2px 8px;border:1px solid var(--ln2);text-transform:uppercase;letter-spacing:.1em}
+.pill.ok{color:var(--ok);border-color:rgba(159,211,138,.5)}.pill.off{color:var(--red);border-color:rgba(255,77,46,.5)}
+ol.steps{margin:0;padding-left:20px;color:var(--dim)}ol.steps li{margin:4px 0}ol.steps b{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<section class="gate" id="gate">
+  <form id="gf" autocomplete="off">
+    <img src="../garuda.png" alt="">
+    <h1>Restricted</h1>
+    <input id="gp" type="password" placeholder="Passphrase" autofocus>
+    <button class="pri" type="submit">Enter</button>
+    <div class="msg" id="gm"></div>
+  </form>
+</section>
+
+<div id="app" hidden>
+<header class="top">
+  <img src="../garuda.png" alt=""><b>DAZ / Control</b>
+  <nav><a href="#stats" data-t="stats">Telemetry</a><a href="#data" data-t="data">Data</a><a href="#fb" data-t="fb">Firebase</a><a href="../" target="_blank">Site ↗</a><a href="#" id="out">Lock</a></nav>
+</header>
+<main>
+
+<section data-p="stats">
+  <h2>Telemetry</h2>
+  <p class="sub">Who opened the archive, from where, and what they read. A device is one browser on one machine (a random ID kept in its storage), so clearing storage or switching browsers counts as a new device.</p>
+  <div class="row" style="margin-bottom:14px">
+    <select id="rng" style="width:auto"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="0">All time</option></select>
+    <button id="rf">Refresh</button><label class="mono" style="font-size:12px;color:var(--dim);display:flex;gap:6px;align-items:center"><input type="checkbox" id="exme" style="width:auto" checked> exclude this device</label>
+    <span class="msg" id="sm"></span>
+  </div>
+  <div id="nofb" class="card" hidden><h3>No database</h3><p class="sub" style="margin:0">Telemetry needs Firebase. Connect it under <a href="#fb" style="color:var(--ink)">Firebase</a>.</p></div>
+  <div id="stw">
+    <div class="tiles">
+      <div class="tile"><div class="k">Devices</div><div class="v" id="t-dev">–</div><div class="d" id="t-dev2"></div></div>
+      <div class="tile"><div class="k">Page views</div><div class="v" id="t-pv">–</div><div class="d" id="t-pv2"></div></div>
+      <div class="tile"><div class="k">Today</div><div class="v" id="t-td">–</div><div class="d" id="t-td2"></div></div>
+      <div class="tile"><div class="k">Views / device</div><div class="v" id="t-vd">–</div><div class="d">average</div></div>
+    </div>
+    <div class="card"><h3>Daily activity</h3><div class="chart" id="c-day"></div><div class="legend"><span><i style="background:var(--red)"></i>Page views</span><span><i style="background:var(--ink)"></i>Devices</span></div></div>
+    <div class="grid2">
+      <div class="card"><h3>Most visited pages</h3><div class="bars" id="c-pages"></div></div>
+      <div class="card"><h3>Most opened dossiers</h3><div class="bars" id="c-ent"></div></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>Device type</h3><div id="c-kind"></div></div>
+      <div class="card"><h3>Referrers</h3><div class="bars" id="c-ref"></div></div>
+    </div>
+    <div class="card"><h3>Devices</h3><div class="tw"><table><thead><tr><th>Device</th><th>Type</th><th>Views</th><th>First seen</th><th>Last seen</th></tr></thead><tbody id="c-devs"></tbody></table></div></div>
+    <div class="card"><h3>Recent visits</h3><div class="tw"><table><thead><tr><th>Time</th><th>Device</th><th>Page</th><th>Type</th><th>Ref</th></tr></thead><tbody id="c-rec"></tbody></table></div></div>
+    <div class="row"><button id="csv">Download visits CSV</button><button class="dng" id="wipe">Purge visit log</button></div>
+  </div>
+</section>
+
+<section data-p="data" hidden>
+  <h2>Data</h2>
+  <p class="sub">Everything the archive holds lives in four Firestore collections — <code>entries</code>, <code>photos</code>, <code>tracks</code>, <code>maptiles</code> — and moves in and out as one JSON file. The same file format is what the site's Archive page exports.</p>
+  <div class="card"><h3>Status</h3><div id="dst" class="mono" style="font-size:13px"></div></div>
+  <div class="card"><h3>Seed the database</h3><p class="sub" style="margin-bottom:12px">Copies <code>data/seed.json</code> (the archive as it stood when it left the artifact) into Firestore. Existing docs with the same ID are overwritten; others are left alone.</p><div class="row"><button class="pri" id="seed">Upload seed to Firestore</button></div></div>
+  <div class="card"><h3>Export / import</h3>
+    <div class="row"><button id="exp">Export Firestore → JSON</button><label class="row" style="gap:8px"><button id="impb" type="button">Import JSON → Firestore</button><input type="file" id="impf" accept=".json,application/json" hidden></label></div>
+    <p class="sub" style="margin:12px 0 0">Import merges by ID. A Firestore doc is capped at 1 MB, so photos uploaded through the site are resized before they're stored; very large pasted images may be refused.</p></div>
+  <div class="msg" id="dm"></div>
+</section>
+
+<section data-p="fb" hidden>
+  <h2>Firebase</h2>
+  <p class="sub">Paste the web-app config from Firebase console → Project settings → Your apps. Saving here applies to <b>this browser only</b>; to switch every visitor over, download <code>config.js</code> and commit it to the repo root.</p>
+  <div class="card"><h3>Connection <span id="fbs" class="pill">–</span></h3>
+    <label class="k" style="font-size:11px;color:var(--dim)">firebaseConfig</label>
+    <textarea id="fbc" spellcheck="false" placeholder='{ apiKey: "…", authDomain: "…", projectId: "…", storageBucket: "…", messagingSenderId: "…", appId: "…" }'></textarea>
+    <div style="height:10px"></div>
+    <label class="k" style="font-size:11px;color:var(--dim)">Admin account email (Firebase Auth, Email/Password)</label>
+    <input id="fbe" placeholder="you@example.com">
+    <div style="height:12px"></div>
+    <div class="row"><button class="pri" id="fbsave">Save &amp; connect</button><button id="fbtest">Test</button><button id="fbdl">Download config.js</button><button id="fbrules">Download firestore.rules</button><button class="dng" id="fbclr">Clear override</button></div>
+    <div class="msg" id="fm" style="margin-top:10px"></div>
+  </div>
+  <div class="card"><h3>Setup, once</h3>
+    <ol class="steps">
+      <li>Create a project at <b>console.firebase.google.com</b> → add a <b>Web app</b> → copy its config here.</li>
+      <li><b>Build → Firestore Database</b> → create (production mode, region <code>asia-southeast2</code> Jakarta).</li>
+      <li><b>Build → Authentication</b> → enable <b>Email/Password</b> → <b>Add user</b> with your email and the edit passphrase as its password.</li>
+      <li>Download <code>firestore.rules</code> above (it has your email baked in) → paste into <b>Firestore → Rules</b> → Publish.</li>
+      <li>Authentication → Settings → <b>Authorized domains</b> → add your Vercel domain.</li>
+      <li>Download <code>config.js</code>, commit it to the repo, let Vercel redeploy. Then <b>Data → Upload seed</b>.</li>
+    </ol>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const BOOT='2ec66d4a7eaa0a8cd7fd6e6ccaf4a65d472ef5ecec03b856d8ed22bc95048ea3';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sha=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+const msg=(el,t,k='')=>{el.textContent=t;el.className='msg '+k};
+let fb=null;const COLS=['entries','photos','tracks','maptiles'];
+
+/* ---------- gate ---------- */
+$('#gf').addEventListener('submit',async e=>{e.preventDefault();const raw=$('#gp').value;msg($('#gm'),'Verifying…');
+  fb=await DAZ.init();let ok=false;
+  if(fb&&fb.cfg.adminEmail){try{await fb.auth.signInWithEmailAndPassword(fb.cfg.adminEmail,raw);ok=fb.isAdmin()}catch(err){ok=false}}
+  else ok=(await sha(raw.trim().toLowerCase()))===BOOT;   // bootstrap gate before Firebase exists
+  if(!ok){msg($('#gm'),'Denied.','err');$('#gp').value='';return}
+  sessionStorage.setItem('daz.adm','1');open_()});
+async function open_(){$('#gate').hidden=true;$('#app').hidden=false;fb=fb||await DAZ.init();fillFb();tab();}
+$('#out').onclick=async e=>{e.preventDefault();sessionStorage.removeItem('daz.adm');try{fb&&await fb.auth.signOut()}catch{}location.reload()};
+(async()=>{if(sessionStorage.getItem('daz.adm')!=='1')return;fb=await DAZ.init();if(fb&&fb.cfg.adminEmail&&!fb.isAdmin())return sessionStorage.removeItem('daz.adm');open_()})();
+
+/* ---------- tabs ---------- */
+function tab(){const t=(location.hash||'#stats').slice(1);$$('[data-p]').forEach(s=>s.hidden=s.dataset.p!==t);$$('nav a[data-t]').forEach(a=>a.classList.toggle('on',a.dataset.t===t));
+  if(t==='stats')loadStats();if(t==='data')dataStatus()}
+addEventListener('hashchange',()=>{if(!$('#app').hidden)tab()});
+
+/* ---------- firebase settings ---------- */
+function parseCfg(t){t=t.trim();if(!t)return null;const m=t.match(/\{[\s\S]*\}/);if(!m)throw new Error('No {…} object found');
+  const js=m[0].replace(/\/\/.*$/gm,'').replace(/([{,]\s*)([A-Za-z_$][\w$]*)\s*:/g,'$1"$2":').replace(/'/g,'"').replace(/,\s*}/g,'}');
+  const o=JSON.parse(js);if(!o.apiKey||!o.projectId)throw new Error('Config needs apiKey and projectId');return o}
+function fillFb(){const c=DAZ.cfg();$('#fbc').value=c?JSON.stringify(c.firebase,null,2):'';$('#fbe').value=c?.adminEmail||'';
+  const over=!!localStorage.getItem('daz.fbconfig');const p=$('#fbs');
+  if(fb){p.textContent=over?'connected · browser override':'connected · config.js';p.className='pill ok'}else{p.textContent='not connected';p.className='pill off'}}
+function cur(){return{firebase:parseCfg($('#fbc').value),adminEmail:$('#fbe').value.trim()}}
+$('#fbsave').onclick=()=>{try{const c=cur();if(!c.firebase)throw new Error('Paste a config first');localStorage.setItem('daz.fbconfig',JSON.stringify(c));msg($('#fm'),'Saved. Reloading…','ok');setTimeout(()=>location.reload(),500)}catch(e){msg($('#fm'),e.message,'err')}};
+$('#fbclr').onclick=()=>{localStorage.removeItem('daz.fbconfig');msg($('#fm'),'Override cleared. Reloading…','ok');setTimeout(()=>location.reload(),500)};
+$('#fbtest').onclick=async()=>{if(!fb)return msg($('#fm'),'Not connected — save a config first.','err');msg($('#fm'),'Testing…');
+  try{const r=await fb.db.collection('entries').limit(1).get({source:'server'});let w='';
+    try{await fb.db.collection('visits').add({device:'admin-test',path:'#test',view:'test',ts:fb.FieldValue.serverTimestamp(),kind:'desktop',ref:'',lang:'',w:0});w=' · visit log writable'}catch(e){w=' · visit log write refused ('+e.code+')'}
+    msg($('#fm'),`Reachable · entries readable (${r.size?'has data':'empty'})${w} · signed in: ${fb.auth.currentUser?.email||'no'}${fb.isAdmin()?' (admin)':''}`,'ok')}catch(e){msg($('#fm'),'Failed: '+(e.code||e.message),'err')}};
+const dl=(name,text,type='text/plain')=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('#fbdl').onclick=()=>{try{const c=cur();dl('config.js',`/* Direktorat Arsip Zona — site configuration. The Firebase web config is not a secret; access is enforced by firestore.rules. */\nwindow.DAZ_CONFIG = ${JSON.stringify(c,null,2)};\n`,'text/javascript')}catch(e){msg($('#fm'),e.message,'err')}};
+$('#fbrules').onclick=async()=>{const em=$('#fbe').value.trim();if(!em)return msg($('#fm'),'Enter the admin email first.','err');
+  try{const t=await (await fetch('../firestore.rules',{cache:'no-cache'})).text();dl('firestore.rules',t.replaceAll('ADMIN_EMAIL@example.com',em.toLowerCase()))}catch{msg($('#fm'),'Could not read firestore.rules from the site.','err')}};
+
+/* ---------- data ---------- */
+async function dataStatus(){const el=$('#dst');if(!fb){el.innerHTML='<span class="pill off">no firebase</span> The site is running on each browser\'s local storage, seeded from data/seed.json.';return}
+  el.textContent='Counting…';try{const n=await Promise.all(COLS.map(c=>fb.db.collection(c).get().then(s=>s.size)));el.innerHTML=COLS.map((c,i)=>`${c} <b>${n[i]}</b>`).join(' &nbsp;·&nbsp; ')+(fb.isAdmin()?' &nbsp; <span class="pill ok">write access</span>':' &nbsp; <span class="pill off">read only — not signed in as admin</span>')}catch(e){el.textContent='Error: '+(e.code||e.message)}}
+async function putAll(d){const ops=[];for(const c of COLS)for(const x of d[c]||[]){if(!x||!x.id)continue;const{id,...rest}=x;ops.push([c,id,rest])}
+  let done=0;for(let i=0;i<ops.length;i+=400){const b=fb.db.batch();for(const[c,id,v]of ops.slice(i,i+400))b.set(fb.db.collection(c).doc(id),v);await b.commit();done+=Math.min(400,ops.length-i);msg($('#dm'),`Writing… ${done}/${ops.length}`)}return ops.length}
+const need=()=>{if(!fb){msg($('#dm'),'Connect Firebase first.','err');return false}if(!fb.isAdmin()){msg($('#dm'),'Signed-in admin required (set admin email, then lock and re-enter).','err');return false}return true};
+$('#seed').onclick=async()=>{if(!need())return;if(!confirm('Upload data/seed.json into Firestore? Docs with matching IDs are overwritten.'))return;
+  try{const d=await (await fetch('../data/seed.json',{cache:'no-cache'})).json();const n=await putAll(d);msg($('#dm'),`Seeded ${n} docs.`,'ok');dataStatus()}catch(e){msg($('#dm'),'Failed: '+(e.code||e.message),'err')}};
+$('#exp').onclick=async()=>{if(!fb)return msg($('#dm'),'Connect Firebase first.','err');try{const o={version:1,exported:new Date().toISOString()};for(const c of COLS){const s=await fb.db.collection(c).get();o[c]=s.docs.map(d=>({...d.data(),id:d.id}))}
+  dl(`arsip-zona-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify(o,null,1),'application/json');msg($('#dm'),'Exported.','ok')}catch(e){msg($('#dm'),'Failed: '+(e.code||e.message),'err')}};
+$('#impb').onclick=()=>$('#impf').click();
+$('#impf').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||!need())return;try{let d=JSON.parse(await f.text());
+  if(Array.isArray(d))d={entries:d};else if(!COLS.some(c=>Array.isArray(d[c]))&&d.entries&&typeof d.entries==='object')d.entries=Object.values(d.entries);
+  if(!confirm(`Import ${COLS.map(c=>(d[c]||[]).length+' '+c).join(', ')}?`))return;const n=await putAll(d);msg($('#dm'),`Imported ${n} docs.`,'ok');dataStatus()}catch(err){msg($('#dm'),'Import failed: '+(err.code||err.message),'err')}};
+
+/* ---------- telemetry ---------- */
+let V=[],titles={};
+const DAY=864e5,dkey=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const fmtT=t=>new Date(t).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
+const short=d=>d==='anon'?'anon':String(d).slice(0,8);
+function pageLabel(p){if(!p||p==='#home'||p==='#')return'Home / briefing';const m={'#graph':'Branch graph','#map':'Zone map','#memories':'Memories','#playlist':'Arsip Radio','#archive':'Archive'};if(m[p])return m[p];
+  if(p.startsWith('#t-'))return'Index · '+p.slice(3);if(p.startsWith('#e-'))return'Dossier · '+(titles[p.slice(3)]||p.slice(3));return p}
+async function loadStats(){if(!fb){$('#nofb').hidden=false;$('#stw').hidden=true;return}$('#nofb').hidden=true;$('#stw').hidden=false;msg($('#sm'),'Loading…');
+  try{if(!Object.keys(titles).length){try{const s=await fb.db.collection('entries').get();s.forEach(d=>titles[d.id]=d.data().title)}catch{}}
+    const days=+$('#rng').value;let q=fb.db.collection('visits');if(days)q=q.where('ts','>=',new Date(Date.now()-days*DAY));
+    const s=await q.orderBy('ts','desc').limit(20000).get();
+    V=s.docs.map(d=>{const x=d.data();return{...x,id:d.id,t:x.ts?.toMillis?x.ts.toMillis():Date.now()}}).filter(v=>v.device!=='admin-test').sort((a,b)=>b.t-a.t);
+    msg($('#sm'),`${s.size} records${s.size>=20000?' (capped)':''}`);render()}catch(e){msg($('#sm'),'Failed: '+(e.code||e.message)+(e.code==='permission-denied'?' — sign in as admin & publish rules':''),'err')}}
+$('#rf').onclick=loadStats;$('#rng').onchange=loadStats;$('#exme').onchange=()=>render();
+function render(){const me=DAZ.device();const v=$('#exme').checked?V.filter(x=>x.device!==me):V;
+  const devs=new Map();for(const x of v){const d=devs.get(x.device)||{n:0,first:x.t,last:x.t,kind:x.kind};d.n++;d.first=Math.min(d.first,x.t);d.last=Math.max(d.last,x.t);devs.set(x.device,d)}
+  const today=dkey(Date.now());const tv=v.filter(x=>dkey(x.t)===today);const days=+$('#rng').value;
+  const newDev=[...devs.values()].filter(d=>dkey(d.first)===today).length;
+  $('#t-dev').textContent=devs.size;$('#t-dev2').textContent=days?`in ${days} days`:'all time';
+  $('#t-pv').textContent=v.length;$('#t-pv2').textContent=days?`in ${days} days`:'all time';
+  $('#t-td').textContent=tv.length;$('#t-td2').textContent=`${new Set(tv.map(x=>x.device)).size} devices · ${newDev} new`;
+  $('#t-vd').textContent=devs.size?(v.length/devs.size).toFixed(1):'–';
+  dayChart(v,days);
+  const cnt=(arr,f)=>{const m=new Map();for(const x of arr){const k=f(x);if(k==null)continue;m.set(k,(m.get(k)||0)+1)}return[...m].sort((a,b)=>b[1]-a[1])};
+  bars('#c-pages',cnt(v,x=>x.path?.startsWith('#e-')?'Dossier pages (all)':pageLabel(x.path)).slice(0,12));
+  bars('#c-ent',cnt(v.filter(x=>x.path?.startsWith('#e-')),x=>x.path).slice(0,12).map(([p,n])=>[pageLabel(p),n,'../'+p]));
+  bars('#c-ref',cnt(v,x=>x.ref||'(direct)').slice(0,8));
+  const k=cnt([...devs.values()],d=>d.kind||'unknown'),tot=devs.size||1,col={desktop:'var(--ink)',mobile:'var(--red)',unknown:'var(--mute)'};
+  $('#c-kind').innerHTML=devs.size?`<div class="seg">${k.map(([n,c])=>`<i style="width:${c/tot*100}%;background:${col[n]||'var(--dim)'}" title="${n}: ${c}"></i>`).join('')}</div><div class="legend">${k.map(([n,c])=>`<span><i style="background:${col[n]||'var(--dim)'}"></i>${n} — ${c} (${Math.round(c/tot*100)}%)</span>`).join('')}</div>`:'<p class="msg">No data yet.</p>';
+  $('#c-devs').innerHTML=[...devs].sort((a,b)=>b[1].last-a[1].last).slice(0,200).map(([id,d])=>`<tr><td>${esc(short(id))}</td><td>${esc(d.kind||'')}</td><td>${d.n}</td><td>${fmtT(d.first)}</td><td>${fmtT(d.last)}</td></tr>`).join('')||'<tr><td colspan="5" class="msg">No visits yet.</td></tr>';
+  $('#c-rec').innerHTML=v.slice(0,150).map(x=>`<tr><td>${fmtT(x.t)}</td><td>${esc(short(x.device))}</td><td>${esc(pageLabel(x.path))}</td><td>${esc(x.kind||'')}</td><td>${esc(x.ref||'')}</td></tr>`).join('')||'<tr><td colspan="5" class="msg">No visits yet.</td></tr>'}
+function bars(sel,rows){const el=$(sel);if(!rows.length){el.innerHTML='<p class="msg">No data yet.</p>';return}const mx=rows[0][1];
+  el.innerHTML=rows.map(([k,n,href])=>`<div class="bar"><div class="lab"><i style="width:${n/mx*100}%"></i>${href?`<a href="${esc(href)}" target="_blank">${esc(k)}</a>`:esc(k)}</div><div class="n">${n}</div></div>`).join('')}
+function dayChart(v,days){const el=$('#c-day');const end=new Date();end.setHours(0,0,0,0);
+  let n=days||Math.max(7,Math.ceil((Date.now()-Math.min(...v.map(x=>x.t),Date.now()))/DAY)+1);n=Math.min(n,365);
+  const keys=[];for(let i=n-1;i>=0;i--)keys.push(dkey(end.getTime()-i*DAY));
+  const pv=Object.fromEntries(keys.map(k=>[k,0])),dv=Object.fromEntries(keys.map(k=>[k,new Set()]));
+  for(const x of v){const k=dkey(x.t);if(k in pv){pv[k]++;dv[k].add(x.device)}}
+  const W=1000,H=240,L=36,R=10,T=10,B=26,mx=Math.max(4,...Object.values(pv));const nice=Math.ceil(mx/4)*4;
+  const X=i=>L+(n===1?0:(i/(n-1))*(W-L-R)),Y=y=>T+(1-y/nice)*(H-T-B);
+  const line=a=>a.map((y,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(y).toFixed(1)).join('');
+  const P=keys.map(k=>pv[k]),D=keys.map(k=>dv[k].size);
+  const grid=[0,1,2,3,4].map(j=>{const y=nice*j/4;return`<line x1="${L}" x2="${W-R}" y1="${Y(y)}" y2="${Y(y)}" stroke="rgba(239,229,207,.08)"/><text x="${L-8}" y="${Y(y)+4}" text-anchor="end" fill="#6a655b" font-size="11" font-family="'IBM Plex Mono',monospace">${y}</text>`}).join('');
+  const step=Math.ceil(n/8);const xl=keys.map((k,i)=>i%step&&i!==n-1?'':`<text x="${X(i)}" y="${H-6}" text-anchor="middle" fill="#6a655b" font-size="11" font-family="'IBM Plex Mono',monospace">${k.slice(5).replace('-','/')}</text>`).join('');
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily page views and devices">${grid}${xl}
+    <path d="${line(P)} L${X(n-1)} ${Y(0)} L${X(0)} ${Y(0)}Z" fill="rgba(255,77,46,.12)"/>
+    <path d="${line(P)}" fill="none" stroke="#ff4d2e" stroke-width="2" stroke-linejoin="round"/>
+    <path d="${line(D)}" fill="none" stroke="#efe5cf" stroke-width="2" stroke-linejoin="round"/>
+    <line id="xh" y1="${T}" y2="${H-B}" stroke="rgba(239,229,207,.35)" visibility="hidden"/>
+    <circle id="h1" r="4.5" fill="#ff4d2e" stroke="#131311" stroke-width="2" visibility="hidden"/><circle id="h2" r="4.5" fill="#efe5cf" stroke="#131311" stroke-width="2" visibility="hidden"/>
+    <rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" id="hz"/></svg><div class="tip" hidden id="tp"></div>`;
+  const svg=el.querySelector('svg'),tp=el.querySelector('#tp');
+  const show=e=>{const r=svg.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W;const i=Math.max(0,Math.min(n-1,Math.round((sx-L)/(W-L-R)*(n-1))));
+    for(const[id,y]of[['h1',P[i]],['h2',D[i]]]){const c=svg.querySelector('#'+id);c.setAttribute('cx',X(i));c.setAttribute('cy',Y(y));c.setAttribute('visibility','visible')}
+    const xh=svg.querySelector('#xh');xh.setAttribute('x1',X(i));xh.setAttribute('x2',X(i));xh.setAttribute('visibility','visible');
+    tp.hidden=false;tp.style.left=(X(i)/W*r.width)+'px';tp.style.top=(Y(Math.max(P[i],D[i]))/H*r.height)+'px';tp.textContent=`${keys[i]} · ${P[i]} views · ${D[i]} devices`};
+  const hide=()=>{tp.hidden=true;['h1','h2','xh'].forEach(id=>svg.querySelector('#'+id).setAttribute('visibility','hidden'))};
+  svg.addEventListener('pointermove',show);svg.addEventListener('pointerleave',hide)}
+$('#csv').onclick=()=>{const rows=[['time','device','path','page','kind','ref','lang','width']].concat(V.map(x=>[new Date(x.t).toISOString(),x.device,x.path,pageLabel(x.path),x.kind,x.ref,x.lang,x.w]));
+  dl('visits.csv',rows.map(r=>r.map(c=>`"${String(c??'').replace(/"/g,'""')}"`).join(',')).join('\n'),'text/csv')};
+$('#wipe').onclick=async()=>{if(!fb||!fb.isAdmin())return msg($('#sm'),'Admin sign-in required.','err');if(!confirm('Delete every record in the visit log? This cannot be undone.'))return;
+  try{let n=0;for(;;){const s=await fb.db.collection('visits').limit(400).get();if(!s.size)break;const b=fb.db.batch();s.forEach(d=>b.delete(d.ref));await b.commit();n+=s.size;msg($('#sm'),`Deleted ${n}…`)}msg($('#sm'),`Purged ${n} records.`,'ok');loadStats()}catch(e){msg($('#sm'),'Failed: '+(e.code||e.message),'err')}};
+}
+</script>
+</body>
+</html>
