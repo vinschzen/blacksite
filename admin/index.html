@@ -220,10 +220,13 @@ function pageLabel(p){if(!p||p==='#home'||p==='#')return'Home / briefing';const 
   if(p.startsWith('#t-'))return'Index · '+p.slice(3);if(p.startsWith('#e-'))return'Dossier · '+(titles[p.slice(3)]||p.slice(3));return p}
 async function loadStats(){if(!fb){$('#nofb').hidden=false;$('#stw').hidden=true;return}$('#nofb').hidden=true;$('#stw').hidden=false;msg($('#sm'),'Loading…');
   try{if(!Object.keys(titles).length){try{const s=await fb.db.collection('entries').get();s.forEach(d=>titles[d.id]=d.data().title)}catch{}}
-    const days=+$('#rng').value;let q=fb.db.collection('visits');if(days)q=q.where('ts','>=',new Date(Date.now()-days*DAY));
-    const s=await q.orderBy('ts','desc').limit(20000).get();
-    V=s.docs.map(d=>{const x=d.data();return{...x,id:d.id,t:x.ts?.toMillis?x.ts.toMillis():Date.now()}}).filter(v=>v.device!=='admin-test').sort((a,b)=>b.t-a.t);
-    msg($('#sm'),`${s.size} records${s.size>=20000?' (capped)':''}`);render()}catch(e){msg($('#sm'),'Failed: '+(e.code||e.message)+(e.code==='permission-denied'?' — sign in as admin & publish rules':''),'err')}}
+    const days=+$('#rng').value,since=days?Date.now()-days*DAY:0,col=fb.db.collection('visits');
+    // Try the indexed query first; fall back to simpler reads (and filter here) if the database refuses it.
+    const tries=[()=>days?col.where('ts','>=',new Date(since)).orderBy('ts','desc').limit(5000).get():col.orderBy('ts','desc').limit(5000).get(),()=>col.limit(5000).get(),()=>col.get()];
+    let s=null,last=null;for(const f of tries){try{s=await f();break}catch(e){last=e;console.warn('[telemetry] query refused',e.code,e.message);if(e.code==='permission-denied')break}}
+    if(!s)throw last;
+    V=s.docs.map(d=>{const x=d.data();return{...x,id:d.id,t:x.ts?.toMillis?x.ts.toMillis():(typeof x.ts==='number'?x.ts:Date.now())}}).filter(v=>v.device!=='admin-test'&&v.t>=since).sort((a,b)=>b.t-a.t);
+    msg($('#sm'),`${V.length} records${s.size>=5000?' (capped at 5000)':''}`);render()}catch(e){msg($('#sm'),'Failed: '+(e.code||'')+' — '+(e.message||e)+(e.code==='permission-denied'?' (sign in as admin & publish rules)':''),'err')}}
 $('#rf').onclick=loadStats;$('#rng').onchange=loadStats;$('#exme').onchange=()=>render();
 function render(){const me=DAZ.device();const v=$('#exme').checked?V.filter(x=>x.device!==me):V;
   const devs=new Map();for(const x of v){const d=devs.get(x.device)||{n:0,first:x.t,last:x.t,kind:x.kind};d.n++;d.first=Math.min(d.first,x.t);d.last=Math.max(d.last,x.t);devs.set(x.device,d)}
