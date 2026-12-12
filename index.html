@@ -889,7 +889,7 @@ async function boot(){
   db.collection('tracks').onSnapshot(sn=>setTracks(sn.docs.map(d=>({...d.data(),id:d.id}))),()=>{});
   db.collection('photos').onSnapshot(sn=>setPhotos(sn.docs.map(d=>({...d.data(),id:d.id}))),()=>{});
   db.collection('maptiles').onSnapshot(sn=>{const m={};for(const d of sn.docs)m[d.id]=d.data();S.tiles=m;if(location.hash==='#map'&&!S.placing)mapView()},()=>{});
-  unsub=db.collection('entries').onSnapshot(snap=>{if(!snap.metadata.fromCache)clearTimeout(t);S.mode='db';reindex(snap.docs.map(d=>({...d.data(),id:d.id})));foot(snap.metadata.fromCache&&first?'Showing cached copy…':'');if(!snap.metadata.fromCache)first=false},
+  unsub=db.collection('entries').onSnapshot(snap=>{if(!snap.metadata.fromCache)clearTimeout(t);S.mode='db';if(!snap.size&&!snap.metadata.fromCache){fetch('data/seed.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{if(S.all.length)return;reindex(d.entries||[]);if(!S.photos?.length)setPhotos(d.photos||[]);if(!S.tracks?.length)setTracks(d.tracks||[]);foot('Database empty — showing seed copy')}).catch(()=>{});return}reindex(snap.docs.map(d=>({...d.data(),id:d.id})));foot(snap.metadata.fromCache&&first?'Showing cached copy…':'');if(!snap.metadata.fromCache)first=false},
     err=>{clearTimeout(t);if(!S.all.length&&S.mode!=='db')goLocal();else foot('Live link lost — refresh to reconnect')})}
 
 /* ---------- events ---------- */
