@@ -194,7 +194,7 @@ $('#fbtest').onclick=async()=>{if(!fb)return msg($('#fm'),'Not connected — sav
 const dl=(name,text,type='text/plain')=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
 $('#fbdl').onclick=()=>{try{const c=cur();dl('config.js',`/* Direktorat Arsip Zona — site configuration. The Firebase web config is not a secret; access is enforced by firestore.rules. */\nwindow.DAZ_CONFIG = ${JSON.stringify(c,null,2)};\n`,'text/javascript')}catch(e){msg($('#fm'),e.message,'err')}};
 $('#fbrules').onclick=async()=>{const em=$('#fbe').value.trim();if(!em)return msg($('#fm'),'Enter the admin email first.','err');
-  try{const t=await (await fetch('../firestore.rules',{cache:'no-cache'})).text();dl('firestore.rules',t.replaceAll('ADMIN_EMAIL@example.com',em.toLowerCase()))}catch{msg($('#fm'),'Could not read firestore.rules from the site.','err')}};
+  try{const t=await (await fetch('../firestore.rules',{cache:'no-cache'})).text();dl('firestore.rules',t.replace(/token\.email == '[^']*'/,"token.email == '"+em.toLowerCase()+"'"))}catch{msg($('#fm'),'Could not read firestore.rules from the site.','err')}};
 
 /* ---------- data ---------- */
 async function dataStatus(){const el=$('#dst');if(!fb){el.innerHTML='<span class="pill off">no firebase</span> The site is running on each browser\'s local storage, seeded from data/seed.json.';return}
