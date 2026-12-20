@@ -1,6 +1,6 @@
 {
 "version": 1,
-"exported": "2026-12-11",
+"exported": "2026-12-20",
 "entries": [
 {
 "title": "Prologue: Life in the Primate Enclosure",
@@ -188,12 +188,15 @@
 "summary": "The wrestling arena is finished, Masmas joins, and Lambda's notes lead the group south to a crater, ash flats and a black obelisk.",
 "body": "# Back at the Ark\n- The [[Mutant wrestling arena]] project was finished up.\n- [[Bubu]] traded the carcass of the battle robot to the Chronicler for bullets and 2 bottles of booze (around 16–20 servings).\n- Bubu and [[Marlotte|Marlot]] (one of the mutant Bosses) discussed what to do for the future of [[The Ark]]: joining Hell Raider, moving the Ark to [[PAM JAYA]], or other possibilities.\n- During the meeting, one of Marlot's men, [[Masmas]], decided he wanted to join the group, and was taken in.\n- [[M.M.]] did some storytelling in the arena and gained some bullets.\n\n# Why south\n[[Sanca]]'s friend [[Lambda]] left notes, deciphered by M.M., saying she had gone south to investigate a possible sighting of an internal combustion vehicle. All the Gearheads are excited about the possibility of engines since they found out about the [[Helldrivers]]. See [[Lambda's notes]].\n\n# The expedition south\nThe group went south to look for resources.\n- Down south of the Ark: [[The Crater|a wide crater]] with a roaming [[Bitterbeast]] (a giant komodo dragon, it seemed). It can be tamed if a stable is built as the next project.\n- A wide flatland of volcanic ash ([[Ash flats]]).\n- Further down: a [[Black obelisk]] that messed with their minds.\n- Artifacts found: a [[Grenade]] and a [[Chainsaw]]. Also some scrap.",
 "status": "Active",
-"folder": "Latest sessions",
+"folder": "Season Three",
 "session": 16,
-"igdate": "Played 9 Dec 2026",
+"igdate": "S3E1 · Played 9 Dec 2026",
 "created": 1796880000015,
-"updated": 1796880000015,
-"id": "arena-bitterbeast-the-black-obelisk-wr"
+"updated": 1797780000002,
+"id": "arena-bitterbeast-the-black-obelisk-wr",
+"aliases": [
+"S3E1"
+]
 },
 {
 "title": "Bubu",
@@ -235,7 +238,7 @@
 "title": "M.M.",
 "type": "pc",
 "summary": "Chronicler of the Ark; discovered the Ghouls' worm worship and deciphered Lambda's notes.",
-"body": "Chronicler on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Discovered that the [[PAM JAYA]] Ghouls worship a huge [[Worm swarm|worm swarm]] in a vat beneath [[The Pure Plant]].\n- Supported the fight against [[The Living Machine]].\n- Did storytelling in the [[Mutant wrestling arena]] and gained some bullets.\n- Deciphered [[Lambda's notes]].",
+"body": "Chronicler on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Discovered that the [[PAM JAYA]] Ghouls worship a huge [[Worm swarm|worm swarm]] in a vat beneath [[The Pure Plant]].\n- Supported the fight against [[The Living Machine]].\n- Did storytelling in the [[Mutant wrestling arena]] and gained some bullets.\n- Deciphered [[Lambda's notes]].\n- Helped an injured dog-person with thorns in their shoulder at I28, and found a book of reports in [[Biobunker III]] ([[Hammer to Fall]]).",
 "status": "Active",
 "folder": "The Ark mutants",
 "aliases": [
@@ -243,19 +246,19 @@
 ],
 "cls": "Chronicler",
 "created": 1796880000019,
-"updated": 1796880000019,
+"updated": 1797780000008,
 "id": "m-m-wr"
 },
 {
 "title": "Ratnod",
 "type": "pc",
 "summary": "Grunt of the Ark; found Yassan's fate and the artifacts in the Trash Hawk's nest.",
-"body": "Grunt on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- In the [[Trash Hawk]]'s nest, found that [[Yassan]] had perished, and recovered the [[Old Age rifle]] and [[Yassan's diary]] — while saving his friend [[Irina]].\n- Fought [[The Living Machine]] in the ravine with [[Kang-Kul]] and [[Sanca]].",
+"body": "Grunt on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- In the [[Trash Hawk]]'s nest, found that [[Yassan]] had perished, and recovered the [[Old Age rifle]] and [[Yassan's diary]] — while saving his friend [[Irina]].\n- Fought [[The Living Machine]] in the ravine with [[Kang-Kul]] and [[Sanca]].\n- Took a crossbow shot for the dog [[Turi]], who is now his friend, and sniffed out [[The Diamond House]] ([[Hammer to Fall]]).",
 "status": "Active",
 "folder": "The Ark mutants",
 "cls": "Grunt",
 "created": 1796880000020,
-"updated": 1796880000020,
+"updated": 1797780000010,
 "id": "ratnod-wr"
 },
 {
@@ -802,8 +805,10 @@
 "Ark"
 ],
 "created": 1796880000063,
-"updated": 1796880000063,
-"id": "the-ark-wr"
+"updated": 1797780000050,
+"id": "the-ark-wr",
+"mx": 459,
+"my": 762
 },
 {
 "title": "The Junk Delta",
@@ -816,8 +821,10 @@
 "Junk Delta"
 ],
 "created": 1796880000064,
-"updated": 1796880000064,
-"id": "the-junk-delta-wr"
+"updated": 1797780000052,
+"id": "the-junk-delta-wr",
+"mx": 300,
+"my": 725
 },
 {
 "title": "The Pure Plant",
@@ -830,8 +837,10 @@
 "Pure Plant"
 ],
 "created": 1796880000065,
-"updated": 1796880000065,
-"id": "the-pure-plant-wr"
+"updated": 1797780000054,
+"id": "the-pure-plant-wr",
+"mx": 395,
+"my": 380
 },
 {
 "title": "The Ravine (GPB-15)",
@@ -845,8 +854,10 @@
 "the ravine"
 ],
 "created": 1796880000066,
-"updated": 1796880000066,
-"id": "the-ravine-gpb-15-wr"
+"updated": 1797780000058,
+"id": "the-ravine-gpb-15-wr",
+"mx": 395,
+"my": 680
 },
 {
 "title": "The River",
@@ -856,8 +867,10 @@
 "status": "Active",
 "folder": "Jakarta Zone",
 "created": 1796880000067,
-"updated": 1796880000067,
-"id": "the-river-wr"
+"updated": 1797780000056,
+"id": "the-river-wr",
+"mx": 600,
+"my": 590
 },
 {
 "title": "The Crater",
@@ -867,8 +880,10 @@
 "status": "Active",
 "folder": "Jakarta Zone",
 "created": 1796880000068,
-"updated": 1796880000068,
-"id": "the-crater-wr"
+"updated": 1797780000060,
+"id": "the-crater-wr",
+"mx": 430,
+"my": 830
 },
 {
 "title": "Ash flats",
@@ -878,8 +893,10 @@
 "status": "Active",
 "folder": "Jakarta Zone",
 "created": 1796880000069,
-"updated": 1796880000069,
-"id": "ash-flats-wr"
+"updated": 1797780000062,
+"id": "ash-flats-wr",
+"mx": 560,
+"my": 862
 },
 {
 "title": "Black obelisk",
@@ -889,8 +906,10 @@
 "status": "Unknown",
 "folder": "Jakarta Zone",
 "created": 1796880000070,
-"updated": 1796880000070,
-"id": "black-obelisk-wr"
+"updated": 1797780000064,
+"id": "black-obelisk-wr",
+"mx": 690,
+"my": 900
 },
 {
 "title": "The Temple",
@@ -957,8 +976,11 @@
 "status": "Active",
 "folder": "Mechatron-7",
 "created": 1796880000075,
-"updated": 1796880000075,
-"id": "mechatron-7-wr"
+"updated": 1797780000090,
+"id": "mechatron-7-wr",
+"mx": 500,
+"my": 430,
+"map": "m7"
 },
 {
 "title": "Turing Robot Sanatorium",
@@ -971,8 +993,11 @@
 "Sanatorium"
 ],
 "created": 1796880000076,
-"updated": 1796880000076,
-"id": "turing-robot-sanatorium-wr"
+"updated": 1797780000074,
+"id": "turing-robot-sanatorium-wr",
+"mx": 560,
+"my": 650,
+"map": "m7"
 },
 {
 "title": "Residential Sector Poseidon",
@@ -986,8 +1011,11 @@
 "District 3"
 ],
 "created": 1796880000077,
-"updated": 1796880000077,
-"id": "residential-sector-poseidon-wr"
+"updated": 1797780000082,
+"id": "residential-sector-poseidon-wr",
+"mx": 160,
+"my": 850,
+"map": "m7"
 },
 {
 "title": "Omnicron Power Plant",
@@ -1001,8 +1029,11 @@
 "District 15"
 ],
 "created": 1796880000078,
-"updated": 1796880000078,
-"id": "omnicron-power-plant-wr"
+"updated": 1797780000084,
+"id": "omnicron-power-plant-wr",
+"mx": 780,
+"my": 890,
+"map": "m7"
 },
 {
 "title": "Eando's Bar",
@@ -1015,8 +1046,11 @@
 "District 13"
 ],
 "created": 1796880000079,
-"updated": 1796880000079,
-"id": "eando-s-bar-wr"
+"updated": 1797780000080,
+"id": "eando-s-bar-wr",
+"mx": 360,
+"my": 800,
+"map": "m7"
 },
 {
 "title": "The Canyon",
@@ -1029,8 +1063,11 @@
 "District 9"
 ],
 "created": 1796880000080,
-"updated": 1796880000080,
-"id": "the-canyon-wr"
+"updated": 1797780000086,
+"id": "the-canyon-wr",
+"mx": 545,
+"my": 960,
+"map": "m7"
 },
 {
 "title": "Machine Palace",
@@ -1043,8 +1080,11 @@
 "District 7"
 ],
 "created": 1796880000081,
-"updated": 1796880000081,
-"id": "machine-palace-wr"
+"updated": 1797780000076,
+"id": "machine-palace-wr",
+"mx": 300,
+"my": 705,
+"map": "m7"
 },
 {
 "title": "Pinkerdoll Dockyards",
@@ -1057,8 +1097,11 @@
 "District 6"
 ],
 "created": 1796880000082,
-"updated": 1796880000082,
-"id": "pinkerdoll-dockyards-wr"
+"updated": 1797780000078,
+"id": "pinkerdoll-dockyards-wr",
+"mx": 865,
+"my": 760,
+"map": "m7"
 },
 {
 "title": "Central Spire",
@@ -1071,8 +1114,11 @@
 "District 1"
 ],
 "created": 1796880000083,
-"updated": 1796880000083,
-"id": "central-spire-wr"
+"updated": 1797780000072,
+"id": "central-spire-wr",
+"mx": 500,
+"my": 560,
+"map": "m7"
 },
 {
 "title": "Northbay Nandeep 23",
@@ -1082,8 +1128,11 @@
 "status": "Unknown",
 "folder": "Mechatron-7",
 "created": 1796880000084,
-"updated": 1796880000084,
-"id": "northbay-nandeep-23-wr"
+"updated": 1797780000088,
+"id": "northbay-nandeep-23-wr",
+"mx": 150,
+"my": 300,
+"map": "m7"
 },
 {
 "title": "PAM JAYA",
@@ -1355,6 +1404,304 @@
 "created": 1796880000106,
 "updated": 1796880000106,
 "id": "mudskipper-m35-wr"
+},
+{
+"id": "hammer-to-fall-wr",
+"type": "log",
+"title": "Hammer to Fall",
+"folder": "Season Three",
+"session": 17,
+"igdate": "S3E2",
+"aliases": [
+"S3E2"
+],
+"summary": "Plymouth turns out to have been with the crew all along; at I28 the Ark mutants are caught between the Hounds and the Squirrels, find Biobunker III, and press a button that sets off a distant mushroom cloud.",
+"body": "*From [[Plymouth]]'s session journal.*\n\n# Among the crew all along\nTo the Ark crew's surprise, amongst them all this time is a four-armed, chameleon-like Gearhead walking guitarist: [[Plymouth]]. His guitar oddly resembles a gun.\n\n# I28: the dogs\nThe adventure begins at sector I28, where the crew finds themselves in the company of three dog-people. One is injured, with thorns attached to their shoulder, until helped by [[M.M.]]\n- They report they are in conflict with [[The Squirrels|the \"squirrels\"]], and offer refuge for the mutants at their home base.\n- They have made a civilization on a deserted research facility identified only by the words \"[[ITAS INDO]]\". There is a research facility, and a seemingly broken-down but functional car, half-buried, used as an improvised podium by their Houndmaster, [[Wulf]].\n- They tell the Ark mutants that [[The Master]] left a key inside a box somewhere, until they were lost to the Squirrels, a rival faction.\n\n# The woods: the Squirrels\nHeading outside, the mutants are ambushed by crossbow shots from [[The Woods|the woods]]. [[Ratnod]] tanks a shot to help one of the dogs, who has now become his friend: [[Turi]].\n- After the dogs escape, the Ark mutants make contact with the Squirrels, who take them to their leader, [[The Oldtail Redbutt]].\n- Redbutt tells them the Squirrels have been in constant war with the dogs. [[The Blight]] is pinching them from the east, and the dogs' encroaching territory is pushing them from the west.\n- Redbutt's latest information: their Master has a key, a small \"nut\" shape ([[The Nut]]) that will lead them to the New World.\n- After convincing Redbutt to hand over [[The Master's jacket]], they go to search for the Master's last remnants around a place where the branches look like a diamond.\n\n# One of the hounds\nBack with the dogs for more information, the Ark mutants' bravery is rewarded: they are now considered one of [[The Hounds|the hounds]].\n- [[Plymouth]] opened the car at the dogs' home base. Inside: a [[Semi-automatic pistol]] and a map of a house with a diamond shape on it.\n- Following the map, the Ark mutants head to the house ([[The Diamond House]]), identified by Ratnod's sniffing.\n- Buried at that location: [[The Black Box|a black box]] with an indentation, and nearby a nut shape that fits it. Placing the nut in the indentation opens the box to a red button, which does nothing.\n\n# Biobunker III\nTaking the box back to the dogs' base, they find inside the research facility a sign, [[Biobunker III|BIOBUNKER III]], and a hatch.\n- Inside: a monitor and a cord, which conveniently attaches to the black box.\n- Written on the wall of the underground hatch: [[The wall message|\"Humans destroyed the world. Tail and Hound can rebuild it. TOGETHER!\"]]\n- M.M. discovered a book containing reports.\n- The monitor flashes a symbol of Elysium and the text \"[[Genlab Epsilon]] waiting for report…\". Pressing the button causes a loud noise.\n\n# The mushroom cloud\nA few moments later, outside, the Ark mutants see [[The mushroom cloud|a mushroom cloud]], very far away on the horizon to the west-south-west.\n- The sound of regular toxic pollution, which seems to have been causing [[The Blight]], stopped after the distant explosion.\n- The dogs report some [[Men in formation|\"men\" walking in formation]] nearby.",
+"status": "Active",
+"created": 1797780000003,
+"updated": 1797780000004
+},
+{
+"id": "plymouth-wr",
+"type": "pc",
+"title": "Plymouth",
+"folder": "The Ark mutants",
+"cls": "Gearhead",
+"summary": "Four-armed, chameleon-like Gearhead guitarist; his guitar oddly resembles a gun.",
+"body": "A four-armed, chameleon-like Gearhead and walking guitarist. To the Ark crew's surprise, he had been amongst them all this time ([[Hammer to Fall]]). His guitar oddly resembles a gun.\n- Keeps a session journal.\n- Opened the half-buried car at the [[The Hounds|Hounds']] home base in [[ITAS INDO]], finding a [[Semi-automatic pistol]] and a map of [[The Diamond House]].",
+"status": "Active",
+"created": 1797780000005,
+"updated": 1797780000006
+},
+{
+"id": "the-hounds-wr",
+"type": "faction",
+"title": "The Hounds",
+"folder": "ITAS INDO",
+"aliases": [
+"the dogs",
+"dog-people",
+"hounds"
+],
+"summary": "Dog-people living in the deserted ITAS INDO research facility, led by Houndmaster Wulf; at war with the Squirrels.",
+"body": "Dog-people who have made a civilization on a deserted research facility, [[ITAS INDO]]. Led by their Houndmaster, [[Wulf]].\n- In conflict with [[The Squirrels]]; their encroaching territory pushes the Squirrels from the west.\n- Offered the Ark mutants refuge, and after their bravery now consider them one of the hounds ([[Hammer to Fall]]).\n- Say [[The Master]] left a key inside a box somewhere, until they were lost to the Squirrels.\n- Reported \"men\" walking in formation nearby after the explosion ([[Men in formation]]).\n- Members include [[Turi]].",
+"status": "Active",
+"created": 1797780000011,
+"updated": 1797780000012
+},
+{
+"id": "the-squirrels-wr",
+"type": "faction",
+"title": "The Squirrels",
+"folder": "ITAS INDO",
+"aliases": [
+"squirrels"
+],
+"summary": "Crossbow-armed rival faction of the Hounds, led by The Oldtail Redbutt; squeezed between the Blight and the dogs.",
+"body": "Rival faction of [[The Hounds]], led by [[The Oldtail Redbutt]]. Ambushed the Ark mutants with crossbows from [[The Woods|the woods]] ([[Hammer to Fall]]).\n- In constant war with the dogs.\n- [[The Blight]] is pinching them from the east, and the dogs' territory is pushing them from the west.\n- Say their Master ([[The Master]]) has a key, a small \"nut\" shape ([[The Nut]]), that will lead them to the New World.",
+"status": "Active",
+"created": 1797780000013,
+"updated": 1797780000014
+},
+{
+"id": "wulf-wr",
+"type": "npc",
+"title": "Wulf",
+"folder": "ITAS INDO",
+"aliases": [
+"Houndmaster",
+"Houndmaster Wulf"
+],
+"summary": "Houndmaster of the Hounds; speaks from a half-buried car used as a podium.",
+"body": "Houndmaster of [[The Hounds]]. Uses a half-buried, seemingly broken-down but functional car at [[ITAS INDO]] as an improvised podium ([[Hammer to Fall]]).",
+"status": "Active",
+"created": 1797780000015,
+"updated": 1797780000016
+},
+{
+"id": "turi-wr",
+"type": "npc",
+"title": "Turi",
+"folder": "ITAS INDO",
+"summary": "One of the Hounds; Ratnod took a crossbow shot for him and they are now friends.",
+"body": "One of [[The Hounds]]. When the Squirrels ambushed from the woods, [[Ratnod]] tanked a crossbow shot to help Turi, who has become his friend ([[Hammer to Fall]]).",
+"status": "Active",
+"created": 1797780000017,
+"updated": 1797780000018
+},
+{
+"id": "the-oldtail-redbutt-wr",
+"type": "npc",
+"title": "The Oldtail Redbutt",
+"folder": "ITAS INDO",
+"aliases": [
+"Redbutt",
+"Oldtail"
+],
+"summary": "Leader of the Squirrels; handed the Master's jacket to the Ark mutants.",
+"body": "Leader of [[The Squirrels]] ([[Hammer to Fall]]).\n- Told the Ark mutants of the constant war with the dogs, with [[The Blight]] pinching from the east.\n- Said their Master has a key, a small \"nut\" shape, that will lead them to the New World.\n- Was convinced to hand over [[The Master's jacket]].",
+"status": "Active",
+"created": 1797780000019,
+"updated": 1797780000020
+},
+{
+"id": "the-master-wr",
+"type": "npc",
+"title": "The Master",
+"folder": "ITAS INDO",
+"status": "Unknown",
+"summary": "Figure claimed by both Hounds and Squirrels; left a nut-shaped key and a black box.",
+"body": "Both [[The Hounds]] and [[The Squirrels]] speak of a Master ([[Hammer to Fall]]).\n- The dogs say the Master left a key inside a box somewhere, until they were lost to the Squirrels.\n- The Squirrels say their Master has a key, a small \"nut\" shape ([[The Nut]]), that will lead them to the New World.\n- The Squirrels held [[The Master's jacket]]; the Ark mutants searched for the Master's last remnants at [[The Diamond House]], where [[The Black Box]] was buried.",
+"created": 1797780000021,
+"updated": 1797780000022
+},
+{
+"id": "itas-indo-wr",
+"type": "location",
+"title": "ITAS INDO",
+"folder": "ITAS INDO",
+"aliases": [
+"I28",
+"the dogs' home base",
+"Hound base"
+],
+"summary": "Deserted research facility at sector I28, identified only by \"ITAS INDO\"; home base of the Hounds.",
+"body": "A deserted research facility at sector I28, identified only by the words \"ITAS INDO\". [[The Hounds]] have made a civilization on it ([[Hammer to Fall]]).\n- A research facility, inside which is a sign reading BIOBUNKER III and a hatch ([[Biobunker III]]).\n- A seemingly broken-down but functional car, half-buried, used as an improvised podium by [[Wulf]]. [[Plymouth]] opened it: inside were a [[Semi-automatic pistol]] and a map of a house with a diamond shape on it.",
+"status": "Active",
+"created": 1797780000023,
+"updated": 1797780000066,
+"mx": 470,
+"my": 915
+},
+{
+"id": "biobunker-iii-wr",
+"type": "location",
+"title": "Biobunker III",
+"folder": "ITAS INDO",
+"aliases": [
+"BIOBUNKER III",
+"the hatch"
+],
+"summary": "Underground hatch inside the ITAS INDO research facility; monitor, cord, wall message and a book of reports.",
+"body": "Underground hatch inside the research facility at [[ITAS INDO]], marked by a sign reading BIOBUNKER III ([[Hammer to Fall]]).\n- A monitor and a cord, which attaches to [[The Black Box]]. The monitor flashes a symbol of Elysium and \"[[Genlab Epsilon]] waiting for report…\".\n- [[The wall message]] is written on the wall.\n- [[M.M.]] found a book containing reports here.",
+"status": "Active",
+"created": 1797780000025,
+"updated": 1797780000026
+},
+{
+"id": "the-woods-wr",
+"type": "location",
+"title": "The Woods",
+"folder": "ITAS INDO",
+"aliases": [
+"the woods"
+],
+"summary": "Woods outside the Hounds' base, where the Squirrels ambushed with crossbows.",
+"body": "Woods outside [[ITAS INDO]], from which [[The Squirrels]] ambushed the Ark mutants with crossbow shots ([[Hammer to Fall]]).",
+"status": "Active",
+"created": 1797780000027,
+"updated": 1797780000068,
+"mx": 640,
+"my": 955
+},
+{
+"id": "the-diamond-house-wr",
+"type": "location",
+"title": "The Diamond House",
+"folder": "ITAS INDO",
+"aliases": [
+"the house",
+"diamond"
+],
+"summary": "House marked with a diamond on a map from the car; where branches look like a diamond. The black box was buried here.",
+"body": "A house marked with a diamond shape on a map found in the car at [[ITAS INDO]], around a place where the branches look like a diamond ([[Hammer to Fall]]).\n- Identified by [[Ratnod]]'s sniffing.\n- Buried here: [[The Black Box]], and nearby [[The Nut]], which fits its indentation.\n- Searched as the place of [[The Master]]'s last remnants.",
+"status": "Active",
+"created": 1797780000029,
+"updated": 1797780000070,
+"mx": 330,
+"my": 968
+},
+{
+"id": "the-black-box-wr",
+"type": "item",
+"title": "The Black Box",
+"folder": "ITAS INDO",
+"aliases": [
+"black box",
+"red button"
+],
+"summary": "Buried black box opened by the Nut; a red button inside; plugs into the Biobunker III monitor.",
+"body": "A black box with an indentation, buried at [[The Diamond House]] ([[Hammer to Fall]]).\n- Placing [[The Nut]] in the indentation opens it to a red button, which at first does nothing.\n- Connected by a cord to the monitor in [[Biobunker III]]. With \"[[Genlab Epsilon]] waiting for report…\" on screen, pressing the button caused a loud noise, followed by [[The mushroom cloud]].",
+"status": "Active",
+"created": 1797780000031,
+"updated": 1797780000032
+},
+{
+"id": "the-nut-wr",
+"type": "item",
+"title": "The Nut",
+"folder": "ITAS INDO",
+"aliases": [
+"nut",
+"nut key",
+"the key"
+],
+"summary": "Small nut-shaped key that opens the black box; said to lead to the New World.",
+"body": "The Master's key: a small \"nut\" shape that, according to [[The Oldtail Redbutt]], will lead them to the New World ([[Hammer to Fall]]).\n- Found near [[The Black Box]] at [[The Diamond House]]; it fits the box's indentation and opens it.",
+"status": "Active",
+"created": 1797780000033,
+"updated": 1797780000034
+},
+{
+"id": "the-master-s-jacket-wr",
+"type": "item",
+"title": "The Master's jacket",
+"folder": "ITAS INDO",
+"summary": "Jacket of the Master, handed over by Redbutt.",
+"body": "Jacket of [[The Master]], held by [[The Squirrels]]. [[The Oldtail Redbutt]] was convinced to hand it to the Ark mutants ([[Hammer to Fall]]).",
+"status": "Active",
+"created": 1797780000035,
+"updated": 1797780000036
+},
+{
+"id": "semi-automatic-pistol-wr",
+"type": "item",
+"title": "Semi-automatic pistol",
+"folder": "ITAS INDO",
+"summary": "Found by Plymouth in the half-buried car at the Hounds' base.",
+"body": "Found when [[Plymouth]] opened the half-buried car at [[ITAS INDO]], together with a map of [[The Diamond House]] ([[Hammer to Fall]]).",
+"status": "Active",
+"created": 1797780000037,
+"updated": 1797780000038
+},
+{
+"id": "genlab-epsilon-wr",
+"type": "clue",
+"title": "Genlab Epsilon",
+"folder": "ITAS INDO",
+"status": "Open",
+"aliases": [
+"Elysium",
+"waiting for report"
+],
+"summary": "\"Genlab Epsilon waiting for report…\" — flashed with a symbol of Elysium on the Biobunker III monitor.",
+"body": "With [[The Black Box]] connected, the monitor in [[Biobunker III]] flashed a symbol of Elysium and the text \"Genlab Epsilon waiting for report…\" ([[Hammer to Fall]]).\n- Pressing the button then caused a loud noise, and [[The mushroom cloud]] followed.\n- [[M.M.]] found a book containing reports in the same bunker.",
+"created": 1797780000039,
+"updated": 1797780000040
+},
+{
+"id": "the-mushroom-cloud-wr",
+"type": "clue",
+"title": "The mushroom cloud",
+"folder": "ITAS INDO",
+"status": "Open",
+"aliases": [
+"mushroom cloud",
+"the explosion"
+],
+"summary": "Very far away on the horizon to the west-south-west, after the button was pressed.",
+"body": "A few moments after the button on [[The Black Box]] was pressed in [[Biobunker III]], the Ark mutants saw a mushroom cloud very far away on the horizon, to the west-south-west ([[Hammer to Fall]]).\n- The sound of regular toxic pollution, which seems to have been causing [[The Blight]], stopped after the distant explosion.\n- The dogs then reported [[Men in formation|\"men\" walking in formation]] nearby.",
+"created": 1797780000041,
+"updated": 1797780000042
+},
+{
+"id": "the-blight-wr",
+"type": "clue",
+"title": "The Blight",
+"folder": "ITAS INDO",
+"status": "Open",
+"aliases": [
+"Blight"
+],
+"summary": "Pinches the Squirrels from the east; apparently caused by toxic pollution, whose sound stopped after the explosion.",
+"body": "Pinching [[The Squirrels]] from the east ([[Hammer to Fall]]).\n- The sound of regular toxic pollution seems to have been causing the Blight. It stopped after the distant explosion ([[The mushroom cloud]]).",
+"created": 1797780000043,
+"updated": 1797780000044
+},
+{
+"id": "men-in-formation-wr",
+"type": "clue",
+"title": "Men in formation",
+"folder": "ITAS INDO",
+"status": "Open",
+"aliases": [
+"men walking in formation"
+],
+"summary": "The dogs reported \"men\" walking in formation nearby after the explosion.",
+"body": "After [[The mushroom cloud]], [[The Hounds|the dogs]] reported some \"men\" walking in formation nearby ([[Hammer to Fall]]).",
+"created": 1797780000045,
+"updated": 1797780000046
+},
+{
+"id": "the-wall-message-wr",
+"type": "clue",
+"title": "The wall message",
+"folder": "ITAS INDO",
+"status": "Open",
+"summary": "\"Humans destroyed the world. Tail and Hound can rebuild it. TOGETHER!\"",
+"body": "Written on the wall of the underground hatch in [[Biobunker III]] ([[Hammer to Fall]]):\n\n> Humans destroyed the world. Tail and Hound can rebuild it. TOGETHER!",
+"created": 1797780000047,
+"updated": 1797780000048
 }
 ],
 "photos": [

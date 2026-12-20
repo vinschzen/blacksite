@@ -246,6 +246,7 @@ table.ix{width:100%;border-collapse:collapse}.ix th{text-align:left;font:500 11.
 .corner{position:absolute;font:11px var(--mono);letter-spacing:.06em;color:var(--dim);pointer-events:none;text-transform:uppercase}
 .gz{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px}.gz button{width:40px;height:40px;background:var(--bg);border:1px solid var(--ln2);cursor:var(--cp);font:16px var(--mono)}.gz button:hover{background:var(--ink);color:var(--bg)}
 .mv{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:14px}
+.mtabs{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}.mtabs .btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .mwrap{position:relative;border:1px solid var(--ln2);background:#0c0c0b}.mwrap svg{display:block;width:100%;height:auto;max-height:calc(var(--vh,100vh) - 150px)}
 #ms .ttl{font:700 34px "Cormorant Garamond",serif;fill:#efe5cf}#ms .sub{font:600 15px "Cormorant Garamond",serif;fill:#a39b8b;letter-spacing:.04em}#ms .cmp text{font:700 26px "Cormorant Garamond",serif;fill:#efe5cf}#ms .mk{font:500 13px "IBM Plex Mono",monospace;fill:#a39b8b;letter-spacing:.08em}
 .mwrap.placing svg{cursor:var(--cx)}
@@ -624,7 +625,7 @@ function renderTree(){
     const groups={};for(const e of es)(groups[e.folder||'']=groups[e.folder||'']||[]).push(e);
     const link=e=>`<a class="tl${e.id===cur?' on':''}" href="#e-${e.id}">${ty.k==='log'&&e.session!=null?'<small>Log '+esc(String(e.session).padStart(2,'0'))+'</small>':''}${esc(e.title)}</a>`;
     const open=es.some(e=>e.id===cur)||ty.k==='log'||es.length<6;
-    return `<details${open?' open':''}><summary>${icon(ty.k,12)} <a href="#t-${ty.k}">${ty.n}</a><i>${es.length}</i></summary>${(groups['']||[]).map(link).join('')}${Object.keys(groups).filter(Boolean).sort().map(f=>`<details class="sub"${groups[f].some(e=>e.id===cur)?' open':''}><summary>${esc(f)}<i>${groups[f].length}</i></summary>${groups[f].map(link).join('')}</details>`).join('')}${es.length?'':'<span class="tl" style="color:var(--mute)">Empty</span>'}</details>`}).join('');
+    return `<details${open?' open':''}><summary>${icon(ty.k,12)} <a href="#t-${ty.k}">${ty.n}</a><i>${es.length}</i></summary>${(groups['']||[]).map(link).join('')}${Object.keys(groups).filter(Boolean).sort(ty.k==='log'?(x,y)=>(groups[x][0].session??999)-(groups[y][0].session??999)||x.localeCompare(y):undefined).map(f=>`<details class="sub"${groups[f].some(e=>e.id===cur)?' open':''}><summary>${esc(f)}<i>${groups[f].length}</i></summary>${groups[f].map(link).join('')}</details>`).join('')}${es.length?'':'<span class="tl" style="color:var(--mute)">Empty</span>'}</details>`}).join('');
 }
 
 /* ---------- home ---------- */
@@ -770,40 +771,84 @@ S.tiles={};S.tiling=false;S.tileSel=null;
 const okTile=u=>typeof u==='string'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(u);
 function tileOf(id){const t=S.tiles[id];if(t){if(t.off)return null;if(okTile(t.img))return t.img}return DTILES.includes(id)?'tiles/'+id+'.jpg':null}
 const FX=50,FY=100,KM=33.7;
+const mapOf=e=>e.map||(e.folder==='Mechatron-7'?'m7':'jkt');
+/* ---------- Mechatron-7: schematic cross-section beneath the seabed ---------- */
+let M7SVG=null;
+function m7Base(){if(M7SVG)return M7SVG;let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,X=x=>FX+x,Y=y=>FY+y;
+  const wave=(y0,amp,f,ph)=>{let p='';for(let x=0;x<=1000;x+=10)p+=(x?'L':'M')+X(x)+' '+Y(y0+Math.sin(x*f+ph)*amp+Math.sin(x*f*2.7+ph*1.7)*amp*.45).toFixed(1);return p};
+  const bed=x=>322+Math.sin(x*.011)*14+Math.sin(x*.031+1.3)*6+(x>780?-(x-780)*.06:0);
+  let o='';
+  // water: horizontal hatching fading with depth
+  for(let y=60;y<300;y+=16)o+=`<path d="M${X(0)} ${Y(y)}H${X(1000)}" stroke="#efe5cf" stroke-opacity="${(.13-y/3000).toFixed(3)}" stroke-dasharray="${2+R()*6|0} ${6+R()*14|0}"/>`;
+  o+=`<path d="${wave(32,4,.045,0)}" stroke="#efe5cf" stroke-opacity=".7" stroke-width="1.5"/><path d="${wave(40,3,.06,2)}" stroke="#efe5cf" stroke-opacity=".25"/>`;
+  // seabed and rock strata
+  let bp='';for(let x=0;x<=1000;x+=8)bp+=(x?'L':'M')+X(x)+' '+Y(bed(x)).toFixed(1);
+  o+=`<path d="${bp}L${X(1000)} ${Y(1000)}L${X(0)} ${Y(1000)}Z" fill="#141311"/><path d="${bp}" stroke="#efe5cf" stroke-opacity=".75" stroke-width="2"/>`;
+  for(let k=1;k<9;k++){let p='',d=k*k*7+10;for(let x=0;x<=1000;x+=10)p+=(x?'L':'M')+X(x)+' '+Y(bed(x)+d+Math.sin(x*.02+k)*4).toFixed(1);o+=`<path d="${p}" stroke="#efe5cf" stroke-opacity="${(.2-k*.016).toFixed(3)}" stroke-dasharray="${k%2?'1 5':'14 6'}"/>`}
+  for(let i=0;i<420;i++){const x=R()*1000,y=bed(x)+20+R()*660;const dx=(x-500)/430,dy=(y-900)/520;if(dx*dx+dy*dy<1.04&&y<905)continue;o+=`<circle cx="${X(x).toFixed(1)}" cy="${Y(y).toFixed(1)}" r="${(.6+R()*.9).toFixed(2)}" fill="#efe5cf" fill-opacity="${(.06+R()*.12).toFixed(2)}"/>`}
+  // dock lock shaft from dockyards up to the seabed
+  o+=`<path d="M${X(872)} ${Y(800)}C${X(905)} ${Y(700)} ${X(892)} ${Y(520)} ${X(905)} ${Y(bed(905))}M${X(892)} ${Y(812)}C${X(930)} ${Y(700)} ${X(915)} ${Y(520)} ${X(927)} ${Y(bed(927))}" stroke="#efe5cf" stroke-opacity=".55"/>`;
+  for(let t=0;t<9;t++){const y=330+t*52;o+=`<path d="M${X(896+Math.sin(t)*4)} ${Y(y+20)}h20" stroke="#efe5cf" stroke-opacity=".3"/>`}
+  // dome: inside fill, glass double line, ribs
+  const dome=(rx,ry)=>`M${X(500-rx)} ${Y(900)}A${rx} ${ry} 0 0 1 ${X(500+rx)} ${Y(900)}`;
+  o+=`<path d="${dome(410,515)}Z" fill="#0c0c0b"/><path d="${dome(410,515)}" stroke="#efe5cf" stroke-opacity=".9" stroke-width="2.2"/><path d="${dome(398,503)}" stroke="#efe5cf" stroke-opacity=".35"/>`;
+  for(const rx of [330,240,140,40])o+=`<path d="${dome(rx,515)}" stroke="#efe5cf" stroke-opacity=".09"/>`;
+  for(const f of [.35,.6,.8])o+=`<path d="M${X(500-410*Math.sqrt(1-f*f))} ${Y(900-515*f)}H${X(500+410*Math.sqrt(1-f*f))}" stroke="#efe5cf" stroke-opacity=".07"/>`;
+  // city blocks, clipped to the dome
+  let bl='';for(let x=105;x<895;){const w=14+R()*34,cx=x+w/2,dx=(cx-500)/398,top=900-503*Math.sqrt(Math.max(0,1-dx*dx));
+    const near=Math.abs(cx-500)<70,hmax=Math.max(20,(900-top)*(near?.5:.72)),h=18+R()*hmax*(.35+R()*.65);
+    if(!(cx>515&&cx<585))bl+=`<rect x="${X(x).toFixed(1)}" y="${Y(900-h).toFixed(1)}" width="${(w-3).toFixed(1)}" height="${h.toFixed(1)}" fill="#11100e" stroke="#efe5cf" stroke-opacity="${(.22+R()*.22).toFixed(2)}"/>`;
+    for(let j=0;j<h/14-1;j++)if(R()<.35)bl+=`<rect x="${X(x+3+R()*(w-9)).toFixed(1)}" y="${Y(900-h+8+j*14).toFixed(1)}" width="2" height="2" fill="#efe5cf" fill-opacity=".35"/>`;
+    x+=w}
+  o+=`<clipPath id="m7c"><path d="${dome(396,500)}Z"/></clipPath><g clip-path="url(#m7c)">${bl}</g>`;
+  // central spire
+  o+=`<path d="M${X(474)} ${Y(900)}L${X(490)} ${Y(560)}L${X(500)} ${Y(415)}L${X(510)} ${Y(560)}L${X(526)} ${Y(900)}Z" fill="#11100e" stroke="#efe5cf" stroke-opacity=".8" stroke-width="1.4"/>`;
+  for(let y=600;y<890;y+=34)o+=`<path d="M${X(500-(14+(y-600)*.06))} ${Y(y)}h${2*(14+(y-600)*.06)}" stroke="#efe5cf" stroke-opacity=".3"/>`;
+  // floor, foundations, the canyon trench
+  o+=`<path d="M${X(90)} ${Y(900)}H${X(518)}L${X(536)} ${Y(985)}L${X(560)} ${Y(990)}L${X(572)} ${Y(900)}H${X(910)}" stroke="#efe5cf" stroke-opacity=".8" stroke-width="1.6"/>`;
+  for(let x=100;x<900;x+=22)if(x<510||x>580)o+=`<path d="M${X(x)} ${Y(905)}l-14 26" stroke="#efe5cf" stroke-opacity=".12"/>`;
+  // labels
+  o+=`<g class="mk"><text x="${X(990)}" y="${Y(24)}" text-anchor="end">PERMUKAAN LAUT</text><text x="${X(990)}" y="${Y(bed(990)-12)}" text-anchor="end">DASAR LAUT</text><text x="${X(12)}" y="${Y(990)}">LAPISAN BATUAN</text><text x="${X(920)}" y="${Y(560)}" text-anchor="end" transform="rotate(-78 ${X(920)} ${Y(560)})">JALUR KUNCI · LOCK</text></g>`;
+  // depth ruler (unnumbered)
+  for(let y=40;y<=1000;y+=40)o+=`<path d="M${X(0)} ${Y(y)}h${y%200===40?16:8}" stroke="#efe5cf" stroke-opacity=".5"/>`;
+  return M7SVG=`<g class="mbase m7" fill="none">${o}</g>`}
+
 function mapView(){
-  const locs=S.all.filter(e=>e.type==='location').sort((a,b)=>a.title.localeCompare(b.title));
+  const MID=S.mapId==='m7'?'m7':'jkt',M7=MID==='m7';if(M7){S.tiling=false;S.tileSel=null}
+  const locs=S.all.filter(e=>e.type==='location'&&(mapOf(e)===MID||S.placing===e.id)).sort((a,b)=>a.title.localeCompare(b.title));
   const has=e=>Number.isFinite(e.mx)&&Number.isFinite(e.my)&&e.mx>=0&&e.mx<=1000&&e.my>=0&&e.my<=1000;
   let tiles='',grid='',lab='';
-  for(let c=0;c<10;c++)for(let r=0;r<10;r++){const id='c'+c+'r'+r,u=tileOf(id);if(u)tiles+=`<image class="mt" style="--d:${(Math.abs(c-4.5)+Math.abs(r-3.5))*90+600}ms" href="${u}" x="${FX+c*100}" y="${FY+r*100}" width="100" height="100" preserveAspectRatio="xMidYMid slice"/>`}
-  for(let i=0;i<=10;i++){grid+=`<path pathLength="1" style="--d:${i*55}ms" d="M${FX+i*100} ${FY}V${FY+1000}"/><path pathLength="1" style="--d:${i*55+30}ms" d="M${FX} ${FY+i*100}H${FX+1000}"/>`;if(i%2===0)lab+=`<text x="${FX+i*100}" y="${FY+1028}" text-anchor="middle">${i?(KM*i/10).toFixed(1):'0'}${i===10?' KM':''}</text>`}
-  const sel=S.mapSel&&S.by[S.mapSel],sc=sel&&has(sel)?sel:null;
-  const AN=document.body.classList.contains('anim');const ring=sc?`<circle cx="${FX+sc.mx}" cy="${FY+sc.my}" r="148" fill="none" stroke="#efe5cf" stroke-opacity=".7" stroke-dasharray="1 5" stroke-linecap="round">${AN?`<animateTransform attributeName="transform" type="rotate" from="0 ${FX+sc.mx} ${FY+sc.my}" to="360 ${FX+sc.mx} ${FY+sc.my}" dur="40s" repeatCount="indefinite"/>`:''}</circle><text x="${FX+sc.mx}" y="${FY+sc.my-156}" text-anchor="middle" class="mk">5 KM RADIUS</text>`:'';
+  if(!M7)for(let c=0;c<10;c++)for(let r=0;r<10;r++){const id='c'+c+'r'+r,u=tileOf(id);if(u)tiles+=`<image class="mt" style="--d:${(Math.abs(c-4.5)+Math.abs(r-3.5))*90+600}ms" href="${u}" x="${FX+c*100}" y="${FY+r*100}" width="100" height="100" preserveAspectRatio="xMidYMid slice"/>`}
+  for(let i=0;i<=10;i++){grid+=`<path pathLength="1" style="--d:${i*55}ms" d="M${FX+i*100} ${FY}V${FY+1000}"/><path pathLength="1" style="--d:${i*55+30}ms" d="M${FX} ${FY+i*100}H${FX+1000}"/>`;if(i%2===0&&!M7)lab+=`<text x="${FX+i*100}" y="${FY+1028}" text-anchor="middle">${i?(KM*i/10).toFixed(1):'0'}${i===10?' KM':''}</text>`}
+  const sel=S.mapSel&&S.by[S.mapSel],sc=sel&&has(sel)&&mapOf(sel)===MID?sel:null;
+  const AN=document.body.classList.contains('anim');const ring=sc?`<circle cx="${FX+sc.mx}" cy="${FY+sc.my}" r="148" fill="none" stroke="#efe5cf" stroke-opacity=".7" stroke-dasharray="1 5" stroke-linecap="round">${AN?`<animateTransform attributeName="transform" type="rotate" from="0 ${FX+sc.mx} ${FY+sc.my}" to="360 ${FX+sc.mx} ${FY+sc.my}" dur="40s" repeatCount="indefinite"/>`:''}</circle>${M7?'':`<text x="${FX+sc.mx}" y="${FY+sc.my-156}" text-anchor="middle" class="mk">5 KM RADIUS</text>`}`:'';
   const pins=locs.filter(has).map((e,k)=>{const L=e.mx>760,on=S.mapSel===e.id;return `<g class="pin${on?' on':''}" data-act="pin" data-id="${e.id}" transform="translate(${FX+e.mx} ${FY+e.my})"><g class="pi" style="--d:${1300+k*110}ms">${AN?`<circle r="11" fill="none" stroke="${on?'#ff4d2e':'#efe5cf'}" stroke-width="1"><animate attributeName="r" values="11;38" dur="2.6s" begin="${(k%7)*.37}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.6s" begin="${(k%7)*.37}s" repeatCount="indefinite"/></circle>`:''}<path d="M-7 0H7M0-7V7" stroke-width="2"/><circle r="11" fill="none"/><text x="${L?-18:18}" y="6" text-anchor="${L?'end':'start'}">${esc(e.title.toUpperCase())}</text></g></g>`}).join('');
   const ts=S.tileSel;const tsr=ts?ts.match(/c(\d)r(\d)/):null;
   dyn.innerHTML=`<section class="mv"><div>
+  <div class="mtabs" role="tablist" aria-label="Map"><button role="tab" class="btn${M7?'':' on'}" aria-selected="${!M7}" data-act="mapset" data-m="jkt">Zona Jakarta</button><button role="tab" class="btn${M7?' on':''}" aria-selected="${M7}" data-act="mapset" data-m="m7">Mechatron-7 · Bawah laut</button></div>
   ${S.placing?`<div class="banner"><span>Placing: ${esc(S.by[S.placing]?.title)} — click the map</span><button class="btn warn" data-act="noplace">Cancel</button></div>`:''}
   ${S.tiling?`<div class="banner"><span>${ts?'Cell '+'ABCDEFGHIJ'[+tsr[1]]+(+tsr[2]+1)+' selected':'Imagery mode — click a grid cell'}</span><span style="display:flex;gap:6px;flex-wrap:wrap">${ts?`<button class="btn" data-act="tileup">Upload image</button><button class="btn" data-act="tileoff">Blank cell</button><button class="btn" data-act="tilereset">Reset</button>`:''}<button class="btn warn" data-act="tiledone">Done</button></span></div>`:''}
-  <div class="mwrap${S.placing||S.tiling?' placing':''}${S.mapIntro&&AN?' intro':''}"><svg id="ms" viewBox="0 0 1100 1190" role="img" aria-label="Map of the Jakarta Zone: street network, district borders, Ciliwung river, imagery cells and pinned locations">
-  <text x="550" y="44" text-anchor="middle" class="ttl">Pemetaan</text><text x="550" y="66" text-anchor="middle" class="sub">Zona Jakarta, DKI</text>
-  <g class="cmp"><text x="550" y="90" text-anchor="middle">U</text><text x="550" y="1176" text-anchor="middle">S</text><text x="22" y="608" text-anchor="middle">B</text><text x="1078" y="608" text-anchor="middle">T</text></g>
-  <defs><clipPath id="mfr"><rect x="${FX}" y="${FY}" width="1000" height="1000"/></clipPath><linearGradient id="msw"><stop offset="0" stop-color="#efe5cf" stop-opacity="0"/><stop offset=".85" stop-color="#efe5cf" stop-opacity=".07"/><stop offset="1" stop-color="#ff4d2e" stop-opacity=".55"/></linearGradient></defs><image class="mbase" href="zone-base.svg" x="${FX}" y="${FY}" width="1000" height="1000"/>
-  <g class="mtiles">${tiles}</g><g class="mgrid" fill="none" stroke="#efe5cf" stroke-opacity=".6" stroke-width="1">${grid}</g>${AN?`<g clip-path="url(#mfr)" pointer-events="none"><rect y="${FY}" width="160" height="1000" fill="url(#msw)"><animate attributeName="x" values="${FX-160};${FX+1000}" dur="7s" repeatCount="indefinite"/></rect></g>`:''}<g id="mcur" pointer-events="none" visibility="hidden"><path id="mcl" stroke="#ff4d2e" stroke-opacity=".55" stroke-width="1"/><rect id="mcb" width="100" height="100" fill="none" stroke="#ff4d2e" stroke-opacity=".8" stroke-width="1.5"/></g><text id="mro" class="mk" x="${FX+1000}" y="${FY-12}" text-anchor="end">HOVER TO READ COORDINATES</text>
+  <div class="mwrap${S.placing||S.tiling?' placing':''}${S.mapIntro&&AN?' intro':''}"><svg id="ms" viewBox="0 0 1100 1190" role="img" aria-label="${M7?'Schematic cross-section of Mechatron-7, a glass dome beneath the ocean floor, with pinned locations':'Map of the Jakarta Zone: street network, district borders, Ciliwung river, imagery cells and pinned locations'}">
+  <text x="550" y="44" text-anchor="middle" class="ttl">Pemetaan</text><text x="550" y="66" text-anchor="middle" class="sub">${M7?'Mechatron-7 · Kubah di bawah dasar laut':'Zona Jakarta, DKI'}</text>
+  ${M7?'':'<g class="cmp"><text x="550" y="90" text-anchor="middle">U</text><text x="550" y="1176" text-anchor="middle">S</text><text x="22" y="608" text-anchor="middle">B</text><text x="1078" y="608" text-anchor="middle">T</text></g>'}
+  <defs><clipPath id="mfr"><rect x="${FX}" y="${FY}" width="1000" height="1000"/></clipPath><linearGradient id="msw"><stop offset="0" stop-color="#efe5cf" stop-opacity="0"/><stop offset=".85" stop-color="#efe5cf" stop-opacity=".07"/><stop offset="1" stop-color="#ff4d2e" stop-opacity=".55"/></linearGradient></defs>${M7?m7Base():`<image class="mbase" href="zone-base.svg" x="${FX}" y="${FY}" width="1000" height="1000"/>`}
+  <g class="mtiles">${tiles}</g><g class="mgrid" fill="none" stroke="#efe5cf" stroke-opacity="${M7?.16:.6}" stroke-width="1">${grid}</g>${AN?`<g clip-path="url(#mfr)" pointer-events="none"><rect y="${FY}" width="160" height="1000" fill="url(#msw)"><animate attributeName="x" values="${FX-160};${FX+1000}" dur="7s" repeatCount="indefinite"/></rect></g>`:''}<g id="mcur" pointer-events="none" visibility="hidden"><path id="mcl" stroke="#ff4d2e" stroke-opacity=".55" stroke-width="1"/><rect id="mcb" width="100" height="100" fill="none" stroke="#ff4d2e" stroke-opacity=".8" stroke-width="1.5"/></g><text id="mro" class="mk" x="${FX+1000}" y="${FY-12}" text-anchor="end">HOVER TO READ COORDINATES</text>
   ${tsr?`<rect x="${FX+tsr[1]*100}" y="${FY+tsr[2]*100}" width="100" height="100" fill="none" stroke="#ff4d2e" stroke-width="3"/>`:''}
   <g class="mk">${lab}</g>
   ${ring}${pins}</svg></div>
-  <p class="note" style="padding:8px 0 0">District borders, coastline and the Ciliwung are traced from real boundary data; toll roads are approximate; street fabric and cell imagery are generated.</p></div>
+  <p class="note" style="padding:8px 0 0">${M7?'Schematic cross-section, not to scale. Mechatron-7 is a glass dome beneath the ocean floor — not part of the Jakarta Zone. Building shapes are generated.':'District borders, coastline and the Ciliwung are traced from real boundary data; toll roads are approximate; street fabric and cell imagery are generated.'}</p></div>
   <aside class="pn mlist"><header><span>Locations</span><span>${locs.length}</span></header>
-  <div class="ml w" style="justify-content:flex-start"><button class="btn" data-act="tilemode">${S.tiling?'Exit imagery mode':'Edit cell imagery'}</button></div>
+  ${M7?'':`<div class="ml w" style="justify-content:flex-start"><button class="btn" data-act="tilemode">${S.tiling?'Exit imagery mode':'Edit cell imagery'}</button></div>`}
   ${locs.map(e=>`<div class="ml${S.mapSel===e.id?' on':''}"><a href="#e-${e.id}">${esc(e.title)}</a>${has(e)?`<button class="btn" data-act="pinsel" data-id="${e.id}">Show</button>`:''}<button class="btn w" data-act="place" data-id="${e.id}">${has(e)?'Move':'Place'}</button></div>`).join('')||'<div class="empty">No locations filed. <a href="#" class="w" data-act="new" data-type="location">File one →</a></div>'}</aside></section>`;
   S.mapIntro=false;{const svg=$('#ms'),cur=$('#mcur'),ro=$('#mro');const pt=svg.createSVGPoint();
    svg.addEventListener('pointermove',ev=>{pt.x=ev.clientX;pt.y=ev.clientY;const q=pt.matrixTransform(svg.getScreenCTM().inverse()),x=q.x-FX,y=q.y-FY;
     if(x<0||y<0||x>1000||y>1000){cur.setAttribute('visibility','hidden');return}cur.setAttribute('visibility','visible');
     $('#mcl').setAttribute('d',`M${FX} ${q.y}H${FX+1000}M${q.x} ${FY}V${FY+1000}`);const c=Math.min(9,Math.floor(x/100)),r=Math.min(9,Math.floor(y/100));$('#mcb').setAttribute('x',FX+c*100);$('#mcb').setAttribute('y',FY+r*100);
-    ro.textContent=`${(6.08+y/1000*.305).toFixed(4)}° S  ${(106.68+x/1000*.305).toFixed(4)}° E  ·  CELL ${'ABCDEFGHIJ'[c]}${r+1}`});
+    ro.textContent=M7?`SKEMA M-7  ·  SEKSI ${'ABCDEFGHIJ'[c]}${r+1}`:`${(6.08+y/1000*.305).toFixed(4)}° S  ${(106.68+x/1000*.305).toFixed(4)}° E  ·  CELL ${'ABCDEFGHIJ'[c]}${r+1}`});
    svg.addEventListener('pointerleave',()=>{cur.setAttribute('visibility','hidden')})}
   $('#ms').addEventListener('click',async ev=>{if(!S.placing&&!S.tiling)return;const svg=ev.currentTarget,pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;const p=pt.matrixTransform(svg.getScreenCTM().inverse());const x=p.x-FX,y=p.y-FY;if(x<0||y<0||x>1000||y>1000)return;
     if(S.tiling){S.tileSel='c'+Math.min(9,Math.floor(x/100))+'r'+Math.min(9,Math.floor(y/100));return mapView()}
-    const e=S.by[S.placing];S.placing=null;if(!e)return mapView();S.mapSel=e.id;try{await save({...e,mx:Math.round(x),my:Math.round(y)});toast('Pinned '+e.title)}catch(err){toast(err.message)}mapView()})}
+    const e=S.by[S.placing];S.placing=null;if(!e)return mapView();S.mapSel=e.id;try{await save({...e,mx:Math.round(x),my:Math.round(y),map:MID});toast('Pinned '+e.title)}catch(err){toast(err.message)}mapView()})}
 async function saveTile(id,data){if(S.ro)return toast('Not permitted');if(S.mode==='db'){const ref=db.collection('maptiles').doc(id);try{if(data)await ref.set(data);else await ref.delete()}catch(err){toast(/invalid_argument|permission-denied/.test(err?.code||'')?'Not permitted':'Could not save cell ('+(err?.code||'error')+')');return}}
   else{const m=loadTiles();if(data)m[id]=data;else delete m[id];try{localStorage.setItem('daz.tiles.v1',JSON.stringify(m))}catch{toast('Browser storage full')}S.tiles=m}
   if(location.hash==='#map')mapView()}
@@ -953,7 +998,8 @@ document.addEventListener('click',async ev=>{const a=ev.target.closest('[data-ac
   else if(act==='del'){if(!delArm){delArm=1;a.textContent='Confirm purge — no undo';setTimeout(()=>{delArm=0;a.textContent='Purge entry'},3500);return}
     const t=S.by[edId]?.title;try{await purge(edId);closeEd();toast('Purged '+t);location.hash='#home'}catch(err){$('#ederr').textContent='Purge failed ('+(err?.code||'error')+')'}}
   else if(act==='focus'){S.gfocus=id;location.hash='#graph'}
-  else if(act==='showmap'||act==='pin'||act==='pinsel'){S.mapSel=id;if(location.hash==='#map')mapView();else location.hash='#map'}
+  else if(act==='mapset'){S.mapId=a.dataset.m;S.mapSel=null;S.placing=null;sfx('switch');S.mapIntro=true;mapView()}
+  else if(act==='showmap'||act==='pin'||act==='pinsel'){S.mapSel=id;if(S.by[id])S.mapId=mapOf(S.by[id]);if(location.hash==='#map')mapView();else location.hash='#map'}
   else if(act==='place'){S.tiling=false;S.tileSel=null;S.placing=id;S.mapSel=id;mapView();toTop()}
   else if(act==='noplace'){S.placing=null;mapView()}
   else if(act==='phup'){if(S.ro)return toast('Not permitted');phIn.click()}
