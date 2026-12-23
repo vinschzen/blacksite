@@ -1,0 +1,204 @@
+{
+ "version": 1,
+ "exported": "2026-12-23",
+ "note": "S3E3 Creep. Import via /admin -> Data -> Import JSON.",
+ "entries": [
+  {
+   "id": "creep-wr",
+   "type": "log",
+   "title": "Creep",
+   "folder": "Season Three",
+   "session": 18,
+   "igdate": "S3E3",
+   "aliases": [
+    "S3E3"
+   ],
+   "summary": "Hounds and Squirrels make peace; the crew finds a lake at H28 with a perfume bottle and a monster fish, then camps in an abandoned hospital at G28 after scaring off a group speaking a strange language.",
+   "body": "*From [[Plymouth]]'s journal.*\n\n# One master\n\"The squirrels and the dogs, you guys serve the same master!\" proclaimed [[Masmas]].\n- By sheer coincidence the Ark crew made the connection that the cages within [[Biobunker III]] are the size of squirrels and dogs.\n- Perhaps whoever this old master is ([[The Master]]) ran experiments that turned squirrels and dogs into the mutated, half-intelligent humanoids they are today. This was a pivotal key in turning the tide of the war between the two factions.\n- A peace treaty between [[The Hounds]] and [[The Squirrels]] was promptly sealed, helped by [[Bubu]] and serenaded by [[Plymouth]] (\"Why Can't We Be Friends\").\n\n# H28: the lake\nThe crew went on to explore H28, led by [[Sanca]]; it turned out to be [[The Lake|a lake]].\n- Sanca spotted a shiny object on a tiny island in the middle of the lake: an artifact, a [[Perfume Bottle]], recovered by Masmas.\n- While recovering it he was attacked by [[The massive fish|a massive fish]]. Combat was quick thanks to Sanca's quick work.\n- The crew suffered rot damage from prolonged exposure. Masmas's eye fell out, and Plymouth suffered a punctured lung; it nearly killed him, if not for Bubu's resuscitation.\n\n# G28: the hospital\nFurther on at G28: [[The Abandoned Hospital|an abandoned hospital]] with multiple floors and an empty elevator shaft. The crew arrived at night.\n- Plymouth sneaked around by climbing the elevator shaft with his four arms, and overheard [[The foreign group|a group of people]] communicating in a strange language, one the crew had heard of in the forbidden books of [[The Ark]].\n- Tapping into his chameleon senses, Plymouth sneaked up on them and tried to make a friendly presence by writing \"FRIENDS ?\" in blood on the ceiling, which promptly terrified them.\n- Further intimidated by Masmas, the group fled the other way, giving the Ark crew the chance to make camp safely in one of the hospital rooms.\n\n# The night\nThe night crept darkly. Bubu butchered and cooked the troublesome fish monster, and the crew rested by a comfy campfire with Plymouth's rendition of Radiohead's \"Creep\". Together they pondered hospital equipment and hazmat suits.",
+   "status": "Active",
+   "created": 1798020000001,
+   "updated": 1798020000002
+  },
+  {
+   "title": "Masmas",
+   "type": "pc",
+   "summary": "One of Marlot's men; decided to join the group.",
+   "body": "One of [[Marlotte|Marlot]]'s men. During the meeting about the Ark's future he decided he wanted to join the group, and was taken in ([[Arena, Bitterbeast & the Black Obelisk]]).\n- Proclaimed that the Squirrels and the dogs serve the same master. Recovered the [[Perfume Bottle]] from the island in [[The Lake]], was attacked by [[The massive fish]], and lost an eye to rot. Intimidated [[The foreign group]] into fleeing ([[Creep]]).",
+   "status": "Active",
+   "folder": "The Ark mutants",
+   "created": 1796880000042,
+   "updated": 1798020000004,
+   "id": "masmas-wr"
+  },
+  {
+   "id": "plymouth-wr",
+   "type": "pc",
+   "title": "Plymouth",
+   "folder": "The Ark mutants",
+   "cls": "Gearhead",
+   "summary": "Four-armed, chameleon-like Gearhead guitarist; his guitar oddly resembles a gun.",
+   "body": "A four-armed, chameleon-like Gearhead and walking guitarist. To the Ark crew's surprise, he had been amongst them all this time ([[Hammer to Fall]]). His guitar oddly resembles a gun.\n- Keeps a session journal.\n- Opened the half-buried car at the [[The Hounds|Hounds']] home base in [[ITAS INDO]], finding a [[Semi-automatic pistol]] and a map of [[The Diamond House]].\n- Serenaded the Hounds–Squirrels peace treaty. Suffered a punctured lung from rot at [[The Lake]] and was saved by [[Bubu]]'s resuscitation. Climbed the elevator shaft of [[The Abandoned Hospital]] and wrote \"FRIENDS ?\" in blood on the ceiling to greet [[The foreign group]] ([[Creep]]).",
+   "status": "Active",
+   "created": 1797780000005,
+   "updated": 1798020000006
+  },
+  {
+   "title": "Bubu",
+   "type": "pc",
+   "summary": "Fixer of the Ark; negotiated the PAM JAYA water deal.",
+   "body": "Fixer sent on the follow-up expedition to [[The Pure Plant]] ([[The Water Crisis & The First Expedition]]).\n- Negotiated the deal with [[PAM JAYA]] after the [[Trash Hawk]] was killed: clean water in exchange for defending the plant and supplying better weapons.\n- Tried to keep control of the water haul; the clash with [[Johamed]] led the PCs to switch allegiance to [[Marlotte]].\n- Supported the fight against [[The Living Machine]].\n- Traded the battle robot carcass to the Chronicler for bullets and booze, and discussed the Ark's future with Marlot ([[Arena, Bitterbeast & the Black Obelisk]]).\n- Helped seal the peace treaty between [[The Hounds]] and [[The Squirrels]], resuscitated [[Plymouth]], and butchered and cooked [[The massive fish]] ([[Creep]]).",
+   "status": "Active",
+   "folder": "The Ark mutants",
+   "cls": "Fixer",
+   "created": 1796880000016,
+   "updated": 1798020000008,
+   "id": "bubu-wr"
+  },
+  {
+   "title": "Sanca",
+   "type": "pc",
+   "summary": "Stalker of the Ark; badly hurt by the living machine; Lambda's friend.",
+   "body": "Stalker on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Scouted the second tremor's source with [[Ravenox]] and found [[The Ravine (GPB-15)]]; attacked by [[The Living Machine]], left battered with a broken arm.\n- Fought the machine again in the ravine and helped destroy it.\n- Friend of [[Lambda]].\n- Led the crew to [[The Lake]] at H28, spotted the [[Perfume Bottle]] on its island, and made quick work of [[The massive fish]] ([[Creep]]).",
+   "status": "Active",
+   "folder": "The Ark mutants",
+   "cls": "Stalker",
+   "created": 1796880000021,
+   "updated": 1798020000010,
+   "id": "sanca-wr",
+   "portrait": "photos/sanca-portrait.jpg"
+  },
+  {
+   "id": "the-hounds-wr",
+   "type": "faction",
+   "title": "The Hounds",
+   "folder": "ITAS INDO",
+   "aliases": [
+    "the dogs",
+    "dog-people",
+    "hounds"
+   ],
+   "summary": "Dog-people living in the deserted ITAS INDO research facility, led by Houndmaster Wulf; at war with the Squirrels.",
+   "body": "Dog-people who have made a civilization on a deserted research facility, [[ITAS INDO]]. Led by their Houndmaster, [[Wulf]].\n- In conflict with [[The Squirrels]]; their encroaching territory pushes the Squirrels from the west.\n- Offered the Ark mutants refuge, and after their bravery now consider them one of the hounds ([[Hammer to Fall]]).\n- Say [[The Master]] left a key inside a box somewhere, until they were lost to the Squirrels.\n- Reported \"men\" walking in formation nearby after the explosion ([[Men in formation]]).\n- Members include [[Turi]].\n- Sealed a peace treaty with [[The Squirrels]] after the Ark crew suggested both serve the same master, perhaps made by his experiments ([[Creep]]).",
+   "status": "Active",
+   "created": 1797780000011,
+   "updated": 1798020000012
+  },
+  {
+   "id": "the-squirrels-wr",
+   "type": "faction",
+   "title": "The Squirrels",
+   "folder": "ITAS INDO",
+   "aliases": [
+    "squirrels"
+   ],
+   "summary": "Crossbow-armed rival faction of the Hounds, led by The Oldtail Redbutt; squeezed between the Blight and the dogs.",
+   "body": "Rival faction of [[The Hounds]], led by [[The Oldtail Redbutt]]. Ambushed the Ark mutants with crossbows from [[The Woods|the woods]] ([[Hammer to Fall]]).\n- In constant war with the dogs.\n- [[The Blight]] is pinching them from the east, and the dogs' territory is pushing them from the west.\n- Say their Master ([[The Master]]) has a key, a small \"nut\" shape ([[The Nut]]), that will lead them to the New World.\n- Sealed a peace treaty with [[The Hounds]] after the Ark crew suggested both serve the same master, perhaps made by his experiments ([[Creep]]).",
+   "status": "Active",
+   "created": 1797780000013,
+   "updated": 1798020000014
+  },
+  {
+   "id": "the-master-wr",
+   "type": "npc",
+   "title": "The Master",
+   "folder": "ITAS INDO",
+   "status": "Unknown",
+   "summary": "Figure claimed by both Hounds and Squirrels; left a nut-shaped key and a black box.",
+   "body": "Both [[The Hounds]] and [[The Squirrels]] speak of a Master ([[Hammer to Fall]]).\n- The dogs say the Master left a key inside a box somewhere, until they were lost to the Squirrels.\n- The Squirrels say their Master has a key, a small \"nut\" shape ([[The Nut]]), that will lead them to the New World.\n- The Squirrels held [[The Master's jacket]]; the Ark mutants searched for the Master's last remnants at [[The Diamond House]], where [[The Black Box]] was buried.\n- The Ark crew noticed the cages in [[Biobunker III]] are the size of squirrels and dogs, and suggested the Master may have run experiments that turned them into the mutated, half-intelligent humanoids they are today ([[Creep]]).",
+   "created": 1797780000021,
+   "updated": 1798020000016
+  },
+  {
+   "id": "biobunker-iii-wr",
+   "type": "location",
+   "title": "Biobunker III",
+   "folder": "ITAS INDO",
+   "aliases": [
+    "BIOBUNKER III",
+    "the hatch"
+   ],
+   "summary": "Underground hatch inside the ITAS INDO research facility; monitor, cord, wall message and a book of reports.",
+   "body": "Underground hatch inside the research facility at [[ITAS INDO]], marked by a sign reading BIOBUNKER III ([[Hammer to Fall]]).\n- A monitor and a cord, which attaches to [[The Black Box]]. The monitor flashes a symbol of Elysium and \"[[Genlab Epsilon]] waiting for report…\".\n- [[The wall message]] is written on the wall.\n- [[M.M.]] found a book containing reports here.\n- Holds cages the size of squirrels and dogs ([[Creep]]).",
+   "status": "Active",
+   "created": 1797780000025,
+   "updated": 1798020000018
+  },
+  {
+   "id": "the-lake-wr",
+   "type": "location",
+   "title": "The Lake",
+   "folder": "ITAS INDO",
+   "aliases": [
+    "H28",
+    "lake"
+   ],
+   "mx": 385,
+   "my": 895,
+   "lbl": "l",
+   "summary": "Lake at sector H28 with a tiny island; a massive fish lives in it.",
+   "body": "A lake at sector H28, found with [[Sanca]] leading ([[Creep]]).\n- A tiny island in the middle held a shiny object: the [[Perfume Bottle]].\n- Home of [[The massive fish]].\n- Prolonged exposure caused rot damage.",
+   "status": "Active",
+   "created": 1798020000019,
+   "updated": 1798020000020
+  },
+  {
+   "id": "the-abandoned-hospital-wr",
+   "type": "location",
+   "title": "The Abandoned Hospital",
+   "folder": "ITAS INDO",
+   "aliases": [
+    "G28",
+    "hospital"
+   ],
+   "mx": 290,
+   "my": 918,
+   "lbl": "l",
+   "summary": "Multi-floor abandoned hospital at G28 with an empty elevator shaft; the crew camped there.",
+   "body": "An abandoned hospital building at sector G28, with multiple floors and an empty elevator shaft ([[Creep]]).\n- [[The foreign group]] was there at night, speaking a strange language, until they fled.\n- The Ark crew made camp in one of the hospital rooms, and pondered hospital equipment and hazmat suits.",
+   "status": "Active",
+   "created": 1798020000021,
+   "updated": 1798020000022
+  },
+  {
+   "id": "perfume-bottle-wr",
+   "type": "item",
+   "title": "Perfume Bottle",
+   "folder": "ITAS INDO",
+   "summary": "Artifact from the tiny island in the lake at H28; recovered by Masmas.",
+   "body": "An artifact spotted by [[Sanca]] on the tiny island in the middle of [[The Lake]], and recovered by [[Masmas]], who was attacked by [[The massive fish]] while doing so ([[Creep]]).",
+   "status": "Active",
+   "created": 1798020000023,
+   "updated": 1798020000024
+  },
+  {
+   "id": "the-massive-fish-wr",
+   "type": "npc",
+   "title": "The massive fish",
+   "folder": "Creatures & threats",
+   "status": "Deceased",
+   "aliases": [
+    "fish monster",
+    "massive fish"
+   ],
+   "summary": "Attacked Masmas at the lake; killed, then butchered and cooked by Bubu.",
+   "body": "A massive fish in [[The Lake]] that attacked [[Masmas]] as he recovered the [[Perfume Bottle]]. The fight was quick thanks to [[Sanca]]. [[Bubu]] later butchered and cooked it at the hospital camp ([[Creep]]).",
+   "created": 1798020000025,
+   "updated": 1798020000026
+  },
+  {
+   "id": "the-foreign-group-wr",
+   "type": "faction",
+   "title": "The foreign group",
+   "folder": "ITAS INDO",
+   "status": "Unknown",
+   "aliases": [
+    "strange language",
+    "foreign crew"
+   ],
+   "summary": "People at the G28 hospital speaking a strange language from the Ark's forbidden books; fled from Plymouth and Masmas.",
+   "body": "A group of people [[Plymouth]] overheard at night in [[The Abandoned Hospital]], communicating in a strange language the Ark crew had heard of in the forbidden books of [[The Ark]] ([[Creep]]).\n- Terrified by \"FRIENDS ?\" written in blood on the ceiling, and further intimidated by [[Masmas]], they fled the other way.",
+   "created": 1798020000027,
+   "updated": 1798020000028
+  }
+ ]
+}
