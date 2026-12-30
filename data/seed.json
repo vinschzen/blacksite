@@ -1,6 +1,6 @@
 {
 "version": 1,
-"exported": "2026-12-23",
+"exported": "2026-12-30",
 "entries": [
 {
 "title": "Prologue: Life in the Primate Enclosure",
@@ -238,7 +238,7 @@
 "title": "M.M.",
 "type": "pc",
 "summary": "Chronicler of the Ark; discovered the Ghouls' worm worship and deciphered Lambda's notes.",
-"body": "Chronicler on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Discovered that the [[PAM JAYA]] Ghouls worship a huge [[Worm swarm|worm swarm]] in a vat beneath [[The Pure Plant]].\n- Supported the fight against [[The Living Machine]].\n- Did storytelling in the [[Mutant wrestling arena]] and gained some bullets.\n- Deciphered [[Lambda's notes]].\n- Helped an injured dog-person with thorns in their shoulder at I28, and found a book of reports in [[Biobunker III]] ([[Hammer to Fall]]).",
+"body": "Chronicler on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Discovered that the [[PAM JAYA]] Ghouls worship a huge [[Worm swarm|worm swarm]] in a vat beneath [[The Pure Plant]].\n- Supported the fight against [[The Living Machine]].\n- Did storytelling in the [[Mutant wrestling arena]] and gained some bullets.\n- Deciphered [[Lambda's notes]].\n- Helped an injured dog-person with thorns in their shoulder at I28, and found a book of reports in [[Biobunker III]] ([[Hammer to Fall]]).\n- Mediated between [[Joko]] and [[Khuryono]], getting Joko to agree to a path towards alliance, and helped save [[Plymouth]] in the swamp ([[Holding Out for a Hero]]).",
 "status": "Active",
 "folder": "The Ark mutants",
 "aliases": [
@@ -246,31 +246,31 @@
 ],
 "cls": "Chronicler",
 "created": 1796880000019,
-"updated": 1797780000008,
+"updated": 1798620000010,
 "id": "m-m-wr"
 },
 {
 "title": "Ratnod",
 "type": "pc",
 "summary": "Grunt of the Ark; found Yassan's fate and the artifacts in the Trash Hawk's nest.",
-"body": "Grunt on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- In the [[Trash Hawk]]'s nest, found that [[Yassan]] had perished, and recovered the [[Old Age rifle]] and [[Yassan's diary]] — while saving his friend [[Irina]].\n- Fought [[The Living Machine]] in the ravine with [[Kang-Kul]] and [[Sanca]].\n- Took a crossbow shot for the dog [[Turi]], who is now his friend, and sniffed out [[The Diamond House]] ([[Hammer to Fall]]).",
+"body": "Grunt on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- In the [[Trash Hawk]]'s nest, found that [[Yassan]] had perished, and recovered the [[Old Age rifle]] and [[Yassan's diary]] — while saving his friend [[Irina]].\n- Fought [[The Living Machine]] in the ravine with [[Kang-Kul]] and [[Sanca]].\n- Took a crossbow shot for the dog [[Turi]], who is now his friend, and sniffed out [[The Diamond House]] ([[Hammer to Fall]]).\n- Narrated Plymouth's sneak into [[The Overpasses]] as a live feed through his clairvoyance ([[Holding Out for a Hero]]).",
 "status": "Active",
 "folder": "The Ark mutants",
 "cls": "Grunt",
 "created": 1796880000020,
-"updated": 1797780000010,
+"updated": 1798620000012,
 "id": "ratnod-wr"
 },
 {
 "title": "Sanca",
 "type": "pc",
 "summary": "Stalker of the Ark; badly hurt by the living machine; Lambda's friend.",
-"body": "Stalker on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Scouted the second tremor's source with [[Ravenox]] and found [[The Ravine (GPB-15)]]; attacked by [[The Living Machine]], left battered with a broken arm.\n- Fought the machine again in the ravine and helped destroy it.\n- Friend of [[Lambda]].\n- Led the crew to [[The Lake]] at H28, spotted the [[Perfume Bottle]] on its island, and made quick work of [[The massive fish]] ([[Creep]]).",
+"body": "Stalker on the follow-up expedition ([[The Water Crisis & The First Expedition]]).\n- Scouted the second tremor's source with [[Ravenox]] and found [[The Ravine (GPB-15)]]; attacked by [[The Living Machine]], left battered with a broken arm.\n- Fought the machine again in the ravine and helped destroy it.\n- Friend of [[Lambda]].\n- Led the crew to [[The Lake]] at H28, spotted the [[Perfume Bottle]] on its island, and made quick work of [[The massive fish]] ([[Creep]]).\n- Burned [[The plant creature]] and was caught by it until Ravanox shot it. Spotted acid burns on a Merdeka man like Lambda's, insisted on a search, and carried [[Lambda]] out of the well ([[Holding Out for a Hero]]).",
 "status": "Active",
 "folder": "The Ark mutants",
 "cls": "Stalker",
 "created": 1796880000021,
-"updated": 1798020000010,
+"updated": 1798620000014,
 "id": "sanca-wr",
 "portrait": "photos/sanca-portrait.jpg"
 },
@@ -448,12 +448,12 @@
 {
 "title": "Lambda",
 "type": "npc",
-"summary": "Gearhead, Sanca's friend; vanished from her den and left notes about going south.",
-"body": "A Gearhead and friend of [[Sanca]]. One of three survivors from [[Yassan]]'s team, left behind to guard [[The Pure Plant]].\n- Disappeared from her den ([[The Impossible Hunting Solution]]). Of all [[The Living Machine]]'s victims, her body was the only one missing.\n- Left notes, deciphered by [[M.M.]], saying she had gone south to investigate a possible sighting of an internal combustion vehicle. See [[Lambda's notes]].",
-"status": "Missing",
+"summary": "Gearhead, Sanca's friend; found bound in a well at the Merdeka People's overpass stronghold and rescued.",
+"body": "A Gearhead and friend of [[Sanca]]. One of three survivors from [[Yassan]]'s team, left behind to guard [[The Pure Plant]].\n- Disappeared from her den ([[The Impossible Hunting Solution]]). Of all [[The Living Machine]]'s victims, her body was the only one missing.\n- Left notes, deciphered by [[M.M.]], saying she had gone south to investigate a possible sighting of an internal combustion vehicle. See [[Lambda's notes]].\n- Found by the Ark crew naked and bound in straps inside a well under a shed at [[The Overpasses]], held by [[The Merdeka People]]. Carried out by [[Sanca]] and the crew, she croaked asking to go home ([[Holding Out for a Hero]]).",
+"status": "Active",
 "folder": "The Ark",
 "created": 1796880000034,
-"updated": 1796880000034,
+"updated": 1798620000004,
 "id": "lambda-wr"
 },
 {
@@ -515,14 +515,15 @@
 "title": "Ravenox",
 "type": "npc",
 "summary": "Dog Handler with his dog Mukti; pulled Sanca out of the pipe.",
-"body": "Dog Handler, with his dog Mukti. Scouted the second tremor with [[Sanca]] and found [[The Ravine (GPB-15)]]; he and Mukti dragged the injured Sanca out of the pipe.",
+"body": "Dog Handler, with his dog Mukti. Scouted the second tremor with [[Sanca]] and found [[The Ravine (GPB-15)]]; he and Mukti dragged the injured Sanca out of the pipe.\n- Travelling with the Ark crew as their dog handler. Shot [[The plant creature]] to free Sanca, and used his mutant ability to parasitically extract the rot from [[Plymouth]]'s body, which unlocked a new mutant ability, telepathy. Mukti traced Lambda's scent to [[The Overpasses]] ([[Holding Out for a Hero]]).",
 "status": "Active",
 "folder": "The Ark",
 "aliases": [
-"Mukti"
+"Mukti",
+"Ravanox"
 ],
 "created": 1796880000040,
-"updated": 1796880000040,
+"updated": 1798620000006,
 "id": "ravenox-wr"
 },
 {
@@ -1428,10 +1429,10 @@
 "folder": "The Ark mutants",
 "cls": "Gearhead",
 "summary": "Four-armed, chameleon-like Gearhead guitarist; his guitar oddly resembles a gun.",
-"body": "A four-armed, chameleon-like Gearhead and walking guitarist. To the Ark crew's surprise, he had been amongst them all this time ([[Hammer to Fall]]). His guitar oddly resembles a gun.\n- Keeps a session journal.\n- Opened the half-buried car at the [[The Hounds|Hounds']] home base in [[ITAS INDO]], finding a [[Semi-automatic pistol]] and a map of [[The Diamond House]].\n- Serenaded the Hounds–Squirrels peace treaty. Suffered a punctured lung from rot at [[The Lake]] and was saved by [[Bubu]]'s resuscitation. Climbed the elevator shaft of [[The Abandoned Hospital]] and wrote \"FRIENDS ?\" in blood on the ceiling to greet [[The foreign group]] ([[Creep]]).",
+"body": "A four-armed, chameleon-like Gearhead and walking guitarist. To the Ark crew's surprise, he had been amongst them all this time ([[Hammer to Fall]]). His guitar oddly resembles a gun.\n- Keeps a session journal.\n- Opened the half-buried car at the [[The Hounds|Hounds']] home base in [[ITAS INDO]], finding a [[Semi-automatic pistol]] and a map of [[The Diamond House]].\n- Serenaded the Hounds–Squirrels peace treaty. Suffered a punctured lung from rot at [[The Lake]] and was saved by [[Bubu]]'s resuscitation. Climbed the elevator shaft of [[The Abandoned Hospital]] and wrote \"FRIENDS ?\" in blood on the ceiling to greet [[The foreign group]] ([[Creep]]).\n- Burst blood from his orifices in the swamp and was saved by [[Ravenox|Ravanox]] and [[M.M.]] Sneaked into [[The Overpasses]] with his camouflage, then slipped away to play with some cars, and drove one in to rescue the crew and [[Lambda]] ([[Holding Out for a Hero]]).",
 "status": "Active",
 "created": 1797780000005,
-"updated": 1798020000006
+"updated": 1798620000008
 },
 {
 "id": "the-hounds-wr",
@@ -1784,17 +1785,139 @@
 {
 "id": "the-foreign-group-wr",
 "type": "faction",
-"title": "The foreign group",
-"folder": "ITAS INDO",
+"title": "The Merdeka People",
+"folder": "The Merdeka People",
+"status": "Active",
+"aliases": [
+"the foreign group",
+"foreign crew",
+"strange language",
+"Merdeka"
+],
+"summary": "Uniformed, armed people based in a pile of overpasses; led by Joko, with Khuryono's Grey Hoods. They held Lambda prisoner.",
+"body": "People the Ark crew first met at night in [[The Abandoned Hospital]], communicating in a strange language the crew had heard of in the forbidden books of [[The Ark]] ([[Creep]]). Terrified by \"FRIENDS ?\" written in blood on the ceiling, and further intimidated by [[Masmas]], they fled the other way.\n\nThey identified themselves as the Merdeka People ([[Holding Out for a Hero]]).\n- Led by [[Joko]]; his second-in-command [[Khuryono]] leads [[The Grey Hoods]].\n- Based in [[The Overpasses]], under smoke, watched over by armed men in similar uniforms.\n- Claim the land belonged to their ancestors until foreign forces who call themselves [[Noatun]] took it. They intend to take it back; whoever opposes them is an enemy.\n- One of their men is covered in acid burns, not so different from [[Lambda]]'s.\n- Held Lambda bound in a well under a shed in the middle of the structure. When she was found, a crowd gathered, some shocked, most disgusted.\n- A car chased the Ark crew as they fled.",
+"created": 1798020000027,
+"updated": 1798620000016
+},
+{
+"id": "holding-out-for-a-hero-wr",
+"type": "log",
+"title": "Holding Out for a Hero",
+"folder": "Season Three",
+"session": 19,
+"igdate": "S3E4",
+"aliases": [
+"S3E4",
+"Holding out for a Hero"
+],
+"summary": "Tailing the foreign group west, the crew reaches the Merdeka People's overpass stronghold, finds Lambda bound in a well, and escapes in a car Plymouth drives in.",
+"body": "*From [[Plymouth]]'s journal.*\n\n\"Maybe I can try talking to them!\" insisted [[M.M.]]\n\n# West through the swamp\nAfter a brief rest at [[The Abandoned Hospital|the hospital]], the Ark mutants gathered their bearings and tailed [[The Merdeka People|the group of foreign people]], hoping whatever they were after could lead them to [[Lambda]].\n- Heading west, they came to [[The Flooded Housing District|ruined housing districts]] with musky water up to their shins.\n- [[Sanca]] spotted a strange thing in a nearby bush: a Hound, dead (?), strung up by [[The plant creature|some plant creature]] protruding from its mouth. Horrified, Sanca spouted flames onto the plant, which promptly fought back. [[Ravenox|Ravanox]], the crew's dog handler, quickly shot at it, releasing Sanca from its grasp.\n- Spending time in the swamps, Plymouth burst blood from his orifices and was left incapacitated. Ravanox used his mutant ability to parasitically extract the rot from Plymouth's body; doing so unlocked a new mutant ability, telepathy. Aided by M.M., Plymouth was saved from certain death.\n\n# The overpasses\nThe crew glimpsed the foreign crew's silhouettes in the distance, which led them to [[The Overpasses|a dilapidated pile of overpasses, viaducts and broken-down vehicles]]. Smoke drew over the sky above, and armed men in similar uniforms kept watch.\n- Mukti, Ravanox's trusted dog, traced Lambda's scent to precisely this location.\n- Plymouth sneaked into the structure using his camouflage, with a live feed narrated through [[Ratnod]]'s clairvoyance.\n\n# The Merdeka People\nThe Ark crew infiltrated the facility under the guise of a peaceful alliance and a quest to find their missing friend.\n- The foreign group identified themselves as [[The Merdeka People]], led by [[Joko]]. His right-hand man and apparent second-in-command, [[Khuryono]], leads a more authoritarian sect in grey hoods ([[The Grey Hoods]]).\n- Joko acted even-handedly towards the crew, against Khuryono's scepticism of mutants. Mediated by M.M., Joko agreed to a path towards alliance; Khuryono remained antagonistic, maintaining that mutants are abominations.\n- Joko claims the land belonged to their ancestors until it was taken from them by foreign forces who call themselves [[Noatun]]. They intend to take it back, and whoever opposes them is an enemy.\n- Sanca spotted that one of the Merdeka men was covered in acid burns, not so different from their friend Lambda. On that suspicion Sanca insisted on searching the area, and to Joko's chagrin he conceded, with some supplies as collateral.\n- At this moment Plymouth sneaked away to play with some cars.\n\n# The well\nThe rest of the crew spotted an old shed tucked away in the middle of the structure. Inside, a heavy lid covered a well. Opening it with all their might, they witnessed to their horror a naked body, bound in straps and sweat, weeping in a coarse voice: Lambda.\n- Sanca and the crew quickly carried Lambda out and gave her water.\n- Outraged, they confronted Joko and Khuryono. Joko was taken aback that a prisoner had been kept under his nose; Khuryono remained adamant that the mutants are monsters.\n- A crowd gathered, some shocked, most disgusted, staring at Lambda, until the mutants demanded answers and reparation.\n- Tension grew around Khuryono and the grey hoods cheered, until Lambda croaked, asking to go home.\n\n# The getaway\nIn the midst of the chaos, wheels screeched on concrete, followed by a loud roar. A car drifted alongside them and the crew jumped in hurriedly. At the window, Plymouth greeted them.\n\nWithout a moment to breathe, the car rammed its way out, with another car on its tail.",
+"status": "Active",
+"created": 1798620000001,
+"updated": 1798620000002
+},
+{
+"id": "joko-wr",
+"type": "npc",
+"title": "Joko",
+"folder": "The Merdeka People",
+"summary": "Leader of the Merdeka People; agreed to a path towards alliance with the Ark crew.",
+"body": "Leader of [[The Merdeka People]] ([[Holding Out for a Hero]]).\n- Acted even-handedly towards the Ark crew against [[Khuryono]]'s scepticism, and, mediated by [[M.M.]], agreed to a path towards alliance.\n- Claims the land belonged to their ancestors until it was taken by [[Noatun]], and that they intend to take it back.\n- Conceded to Sanca's search, to his chagrin, with some supplies as collateral.\n- Was taken aback that a prisoner, [[Lambda]], had been kept under his nose.",
+"status": "Active",
+"created": 1798620000017,
+"updated": 1798620000018
+},
+{
+"id": "khuryono-wr",
+"type": "npc",
+"title": "Khuryono",
+"folder": "The Merdeka People",
+"aliases": [
+"Khur"
+],
+"summary": "Joko's second-in-command; leads the Grey Hoods; holds that mutants are abominations.",
+"body": "Right-hand man and apparent second-in-command of [[Joko]], leading a more authoritarian sect in grey hoods, [[The Grey Hoods]] ([[Holding Out for a Hero]]).\n- Sceptical of the mutants and antagonistic, maintaining that mutants are abominations.\n- Remained adamant that the mutants are monsters after [[Lambda]] was found in the well.",
+"status": "Active",
+"created": 1798620000019,
+"updated": 1798620000020
+},
+{
+"id": "the-grey-hoods-wr",
+"type": "faction",
+"title": "The Grey Hoods",
+"folder": "The Merdeka People",
+"aliases": [
+"grey hoods",
+"gray hoods"
+],
+"summary": "Authoritarian sect of the Merdeka People in grey hoods, led by Khuryono.",
+"body": "A more authoritarian sect within [[The Merdeka People]], wearing grey hoods and led by [[Khuryono]]. They cheered as tension grew over [[Lambda]] ([[Holding Out for a Hero]]).",
+"status": "Active",
+"created": 1798620000021,
+"updated": 1798620000022
+},
+{
+"id": "noatun-wr",
+"type": "faction",
+"title": "Noatun",
+"folder": "The Merdeka People",
+"status": "Unknown",
+"summary": "Foreign forces who, according to Joko, took the land from the Merdeka People's ancestors.",
+"body": "According to [[Joko]], the foreign forces who call themselves Noatun took the land from the ancestors of [[The Merdeka People]], who intend to take it back ([[Holding Out for a Hero]]).",
+"created": 1798620000023,
+"updated": 1798620000024
+},
+{
+"id": "the-flooded-housing-district-wr",
+"type": "location",
+"title": "The Flooded Housing District",
+"folder": "The Merdeka People",
+"aliases": [
+"the swamp",
+"swamps",
+"housing districts"
+],
+"mx": 135,
+"my": 866,
+"summary": "Ruined housing districts west of the hospital, with musky water up to the shins; rot in the swamps.",
+"body": "Ruined housing districts west of [[The Abandoned Hospital]], with musky water up to the shins ([[Holding Out for a Hero]]).\n- A dead (?) Hound hung strung up in a bush by [[The plant creature]].\n- Time in the swamps left [[Plymouth]] bursting blood and incapacitated.",
+"status": "Active",
+"created": 1798620000025,
+"updated": 1798620000026
+},
+{
+"id": "the-overpasses-wr",
+"type": "location",
+"title": "The Overpasses",
+"folder": "The Merdeka People",
+"aliases": [
+"overpasses",
+"viaducts",
+"Merdeka base",
+"the shed",
+"the well"
+],
+"mx": 95,
+"my": 795,
+"summary": "The Merdeka People's base: a dilapidated pile of overpasses, viaducts and broken-down vehicles; Lambda was held in a well here.",
+"body": "A dilapidated pile of overpasses, viaducts and broken-down vehicles west of [[The Flooded Housing District]], with smoke drawn over the sky above. Armed men in similar uniforms watch over it. Base of [[The Merdeka People]] ([[Holding Out for a Hero]]).\n- Mukti traced [[Lambda]]'s scent precisely here.\n- An old shed tucked in the middle of the structure holds a well under a heavy lid, where Lambda was kept bound in straps.",
+"status": "Active",
+"created": 1798620000027,
+"updated": 1798620000028
+},
+{
+"id": "the-plant-creature-wr",
+"type": "npc",
+"title": "The plant creature",
+"folder": "Creatures & threats",
 "status": "Unknown",
 "aliases": [
-"strange language",
-"foreign crew"
+"plant creature"
 ],
-"summary": "People at the G28 hospital speaking a strange language from the Ark's forbidden books; fled from Plymouth and Masmas.",
-"body": "A group of people [[Plymouth]] overheard at night in [[The Abandoned Hospital]], communicating in a strange language the Ark crew had heard of in the forbidden books of [[The Ark]] ([[Creep]]).\n- Terrified by \"FRIENDS ?\" written in blood on the ceiling, and further intimidated by [[Masmas]], they fled the other way.",
-"created": 1798020000027,
-"updated": 1798020000028
+"summary": "Plant creature in the flooded housing district, strung up a Hound through its mouth; grabbed Sanca.",
+"body": "A plant creature in [[The Flooded Housing District]], found protruding from the mouth of a dead (?) Hound strung up in a bush. When [[Sanca]] spouted flames onto it, it fought back and grabbed him, until [[Ravenox|Ravanox]] shot it ([[Holding Out for a Hero]]).",
+"created": 1798620000029,
+"updated": 1798620000030
 }
 ],
 "photos": [
